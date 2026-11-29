@@ -462,9 +462,9 @@ którą matematycy nazywają zasadą przechodniości relacji równości (PR):
 PR. Jeżeli *A = B* i *B = C*, to *A = C*.
 
 Ale żeby zastosować PR, wcześniej musimy skorzystać z reguły, która mówi, że relacja równości jest
-zwrotna (ZR), ...
+symetryczna (SM), ...
 
-ZR. Jeżeli *A = B*, to *B = A*.
+SM. Jeżeli *A = B*, to *B = A*.
 
 ... aby ze zdania *p(b|a) \* p(a) = p(b, a)* uzyskać zdanie:
 
@@ -529,7 +529,7 @@ wzorca zapisanego w nawiasach przed strzałką:
 
 *R1 : (x to zdarzenie, y to zdarzenie) → p(x, y) = p(y, x)*.
 
-*R2 : (x to zdarzenie, y to zdarzenie) → p(x|y) \* p(x) = p(x, y)*.
+*R2 : (x to zdarzenie, y to zdarzenie) → p(x|y) \* p(y) = p(x, y)*.
 
 Stosowanie reguł moglibyśmy wtedy zapisywać tak:
 
