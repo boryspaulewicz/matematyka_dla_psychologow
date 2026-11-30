@@ -315,9 +315,9 @@ dowolnego termu typu `Nat`, a stała `dziesiec` jest właśnie takim termem.
 Ten zapis *jest i nie jest* liczbą `12`, zależnie od tego, jak na niego spojżeć. Z jednej strony,
 *oznacza* liczbę `12` i dlatego możemy powiedzieć, że nią *jest*. Z drugiej strony, liczba/term `12`
 jest czymś, co *uzyskujemy na skutek ewaluacji* tego zapisu (a mówiąc dokładniej na skutek
-zastosowania funkcji `dodaj2` do termu `10`), a więc coś musi się *wydarzyć*, żeby ta liczba się tu
-"pojawiła" jako *skutek* tego czegoś, co musi się wydarzyć. W tym sensie ta aplikacja i liczba `12`
-to jedno i to samo i zarazem nie całkiem to samo.
+zastosowania funkcji `dodaj2` do termu `dziesiec`), a więc coś musi się *wydarzyć*, żeby ta liczba się
+tu "pojawiła" jako *skutek* tego czegoś, co musi się wydarzyć. W tym sensie ta aplikacja i liczba `12`
+to jedno i to samo, i zarazem nie całkiem to samo.
 
 Jak się być może domyślasz, ta różnica ma czasem znaczenie, a czasem nie. Wyraźne odróżnienie
 *aplikacji*, czyli samego *zestawienia* funkcji z jej argumentami, od *ewaluacji*, czyli tak lub
