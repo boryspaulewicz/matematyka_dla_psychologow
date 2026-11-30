@@ -248,10 +248,10 @@ fun (n : Nat) => n * n
 ```
 
 Tylko nie wklejaj tego kodu do Leana, bo zobaczysz błąd. To jest poprawny *opis struktury funkcji*,
-ale to *nie* jest poprawny *samodzielny* fragment kodu (czyli term) w języku Lean, ani tym bardziej
-w języku teorii typów, którego Lean jest wersją wzbogaconą. Nie wiem, czy się zgodzisz, ale moim
-zdaniem symbol `=>` bardziej kojarzy się z jakimś (fizycznym, bo przecież tylko takie istnieją)
-procesem niż na przykład symbol `->`, choćby dlatego, że symbol `=>` jest bardziej "mięsisty".
+ale to *nie* jest poprawny *samodzielny* fragment kodu w języku Lean (z powodów, którymi chyba nie warto
+się na tym etapie zajmować). Nie wiem, czy się zgodzisz, ale moim zdaniem symbol `=>` bardziej kojarzy się
+z jakimś (fizycznym, bo przecież tylko takie istnieją) procesem niż na przykład symbol `->`, choćby dlatego,
+że symbol `=>` jest bardziej "mięsisty".
 
 Pozostaje jeszcze kwestia sposobu zapisywania typów tego rodzaju wyrażeń. Zgodzisz się chyba, że
 naturalnie byłoby oznaczać je w sposób, który mówi jaki jest typ argumentu (odpowiadający dziedzinie
@@ -315,9 +315,9 @@ dowolnego termu typu `Nat`, a stała `dziesiec` jest właśnie takim termem.
 Ten zapis *jest i nie jest* liczbą `12`, zależnie od tego, jak na niego spojżeć. Z jednej strony,
 *oznacza* liczbę `12` i dlatego możemy powiedzieć, że nią *jest*. Z drugiej strony, liczba/term `12`
 jest czymś, co *uzyskujemy na skutek ewaluacji* tego zapisu (a mówiąc dokładniej na skutek
-zastosowania funkcji `dodaj2` do termu `2`), a więc coś musi się *wydarzyć*, żeby ta liczba się tu
+zastosowania funkcji `dodaj2` do termu `10`), a więc coś musi się *wydarzyć*, żeby ta liczba się tu
 "pojawiła" jako *skutek* tego czegoś, co musi się wydarzyć. W tym sensie ta aplikacja i liczba `12`
-to to samo i zarazem nie całkiem to samo.
+to jedno i to samo i zarazem nie całkiem to samo.
 
 Jak się być może domyślasz, ta różnica ma czasem znaczenie, a czasem nie. Wyraźne odróżnienie
 *aplikacji*, czyli samego *zestawienia* funkcji z jej argumentami, od *ewaluacji*, czyli tak lub
