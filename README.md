@@ -662,6 +662,10 @@ głębszych zmian struktury tekstu.
 
 Jagodzie Andrzejewskiej, za pomoc w napisaniu bardziej klarownej wersji pewnego fragmentu rozdziału 19.
 
+Weronice Chmielik, za błyskawiczne znalezienie (w niedzielę!) dwóch błędów, jednego dotyczącego nazwy relacji
+(było napisane, że chodzi o zwrotność, a chodziło o symetryczność) i jednego polegającego na tym, że w pewnym
+miejscu było napisane `x`, a powinno być `y`.
+
 [Informacja chce być wolna.](https://en.wikipedia.org/wiki/Information_wants_to_be_free)
 
 <hr>
