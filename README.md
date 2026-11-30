@@ -666,6 +666,9 @@ Weronice Chmielik, za błyskawiczne znalezienie (w niedzielę!) dwóch błędów
 (było napisane, że chodzi o zwrotność, a chodziło o symetryczność) i jednego polegającego na tym, że w pewnym
 miejscu było napisane `x`, a powinno być `y`.
 
+Znowu Weronice Chmielik, za znalezienie błędu w rozdziale 5 (zamiast `2` miało być `dziesiec`) i wykrycie
+mylącego fragmentu dotyczącego "samodzielności" pewnego fragmentu kodu.
+
 [Informacja chce być wolna.](https://en.wikipedia.org/wiki/Information_wants_to_be_free)
 
 <hr>
