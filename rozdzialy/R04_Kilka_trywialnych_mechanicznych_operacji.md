@@ -140,10 +140,12 @@ sposoby działania*? Nawet jeśli przyjmiemy, że matematyka jest czymś, co rac
 "tworzymy", nie ma *dla nas* i nigdy nie będzie innej matematyki niż ta, której *jesteśmy w stanie
 używać do rozumowania*, ponieważ ostatecznie matematyka *jako taka* jest *naszym narzędziem*.
 
-Żeby przepis był przepisem, musi istnieć ktoś, kto może go jako przepisu używać, i tak samo żeby
-sposób używania tego przepisu był tym, czym jest, to jest pewnym sposobem używania czegoś, musi
-istnieć, przynajmniej hipotetycznie, *coś, co może być tak używane* (tutaj przepis) i (choćby tylko
-hipotetyczny) *ktoś, kto może ten sposób stosować*.
+Jeżeli więc faktycznie poznajemy matematykę *odkrywając* coś raczej niż *wymyślając* (od razu widać,
+że to jest naciągana dychotomia, prawda?), to odkrywamy w ten sposób prawdy na temat *relacji między
+nami i doświadczanym przez nas światem*. Żeby przepis był przepisem, musi istnieć ktoś, kto może go
+jako przepisu używać, i tak samo żeby sposób używania tego przepisu był tym, czym jest, to jest
+pewnym sposobem używania czegoś, musi istnieć, przynajmniej hipotetycznie, *coś, co może być tak
+używane* (tutaj przepis) i (choćby tylko hipotetyczny) *ktoś, kto może ten sposób stosować*.
 
 Można powiedzieć, że *dwa* spośród tych trzech pojęć, to jest pojęcia przepisu i sposobu używania
 go, w pewnym sensie "zawierają w sobie" wszystkie trzy pojęcia, razem z pojęciem użytkownika, nawet
