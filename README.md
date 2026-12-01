@@ -27,7 +27,6 @@ zwłaszcza tych krytycznych.
 
 **Historia zmian** jest [tu](Historia_zmian.md), a **spis treści** jest [tam](#spis_tresci).
 
-
 ## Przedmowa
 
 First things first, [podziękowania!](#podziekowania) I pamiętajcie, co powiedziała [Julia
