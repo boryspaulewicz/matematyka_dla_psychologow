@@ -10,9 +10,9 @@ dialogu*, w tym również *uzewnętrznionego dialogu wewnętrznego*, polegające
 sposoby pewnych uniwersalnie użytecznych, dobrze określonych *punktów widzenia* na (jakiekolwiek) to
 samo, których dostarczają jedne z najbardziej abstrakcyjnych teorii współczesnej matematyki. W
 dodatku pomimo czasami ekstremalnego poziomu abstrakcji, matematyka, którą będziemy się tu zajmować,
-jest często technicznie *prostsza* niż ta, z którą można się zapoznać w liceum. To przede wszystkim
-książka o matematyce rozumianej jako *sztuka życzliwego i sceptycznego wsłuchiwania się w siebie*
-(nawzajem).
+jest często technicznie *prostsza* niż ta, z którą można się zapoznać w liceum. To jest przede
+wszystkim książka o matematyce rozumianej jako *sztuka życzliwego i sceptycznego wsłuchiwania się w
+siebie* (nawzajem).
 
 <hr>
 
