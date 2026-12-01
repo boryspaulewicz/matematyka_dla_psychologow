@@ -28,17 +28,18 @@ znacznym stopniu od tego, jak dobrze uda mi się wytłumaczyć to, co omawiam tu
 raz zerknij do poprzedniej wersji po tym, jak przeczytasz tą.
 
 Gdy już objaśnię ogólną strukturę i sposób działania funkcji w Leanie, w następnych rozdziałach
-pokażę Ci, że będziesz już właściwie wiedzieć, czym jest *duży kwantyfikator*, czyli spójnik
-logiczny `∀`, który czytamy jako *dla każdego*. I niewiele będzie trzeba, żebyś zrozumiała, jak w
-logice konstruktywnej działa *implikacja*, którą w logice czytamy jako *jeżeli, to* i oznaczamy
+pokażę Ci, że będziesz już właściwie wiedzieć, czym jest *duży kwantyfikator*, czyli symbol `∀`,
+który czytamy jako *dla każdego*. I niewiele będzie trzeba, żebyś zrozumiała, jak w logice
+konstruktywnej działa *implikacja*, którą w logice czytamy jako *jeżeli, to* i oznaczamy
 nieprzypadkowo tym samym symbolem `→`, który w teorii typów oznacza typ funkcji. Ta zbieżność
 oznaczeń wynika stąd, że w logice konstruktywnej implikacja jest pewnego rodzaju funkcją. Pozostałe
-standardowe *spójniki logiczne* (`∧`, `∨` i `∃`), za wyjątkiem *negacji* (`¬`), można również
-zdefiniować za pomocą funkcji/implikacji, a żeby z kolei zdefiniować negację, wystarczy użyć czegoś,
-co w pewnym sensie zachowuje się jak funkcja. Ale z powodów, które trudno mi teraz dobrze
-wytłumaczyć, te ostatnie spójniki wprowadzę znacznie później. Zapowiadam to już teraz, żeby
-sygnalizując w jaki sposób to jest faktycznie droga na skróty i od podstaw do opanowania matematyki,
-zachęcić Cię do dalszej nauki podstaw teorii typów i jednocześnie podstaw programowania.
+standardowe *spójniki logiczne* (`∧`, `∨`), za wyjątkiem *negacji* (`¬`), jak również kwantyfikator
+egzystencjalny (`∃`), można również zdefiniować za pomocą funkcji/implikacji, a żeby z kolei
+zdefiniować negację, wystarczy użyć czegoś, co w pewnym sensie zachowuje się jak funkcja. Ale z
+powodów, które trudno mi teraz dobrze wytłumaczyć, te symbole pojawią się znacznie później.
+Zapowiadam to już teraz, żeby sygnalizując w jaki sposób to jest faktycznie droga na skróty i od
+podstaw do opanowania matematyki, zachęcić Cię do dalszej nauki podstaw teorii typów i programowania
+funkcyjnego.
 
 Ponieważ *predykaty* (takie jak *jest dziwne* w zdaniu "Życie jest dziwne") to, jak się przekonasz,
 również funkcje, podobnie jak wszelkie relacje, które są zresztą uogólnionymi predykatami, ucząc się
