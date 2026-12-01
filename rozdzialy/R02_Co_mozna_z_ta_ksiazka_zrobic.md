@@ -129,7 +129,7 @@ kiedy*. A może chodzi w tym o to, żeby *kontaktować się częściej z tymi we
 zależy na nauce*? Mogę tylko zgadywać, ale wiem na pewno, że bez tej niezwykle skutecznej i
 gwałtownie zmieniającej nawyki protezy nie miałbym o tym, jak często się uczę, prawie w ogóle
 pojęcia, i mimo szczerych chęci, żeby zdziałać coś wartościowego, dryfowałbym gdzieś pewnie gnany
-wiatrem zgubnych namiętności. Przez co rozumiem głównie, że oglądałbym dużo YouTube'a.
+wiatrem zgubnych namiętności. Przez co mam na myśli, że oglądałbym dużo YouTube'a.
 
 W przypadku niektórych rodzajów zachowań, ale na pewno nie wszystkich, taki monitoring może być
 niezwykle skuteczny i nie trzeba długo czekać, żeby się o tym przekonać. Warto jednak pamiętać, żeby
