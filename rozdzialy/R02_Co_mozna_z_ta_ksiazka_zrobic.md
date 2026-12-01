@@ -165,12 +165,18 @@ Twoja postawa wobec tego, co można znaleźć w publikacjach recenzowanych, stan
 że nie zabraknie Ci wiary, że może kiedyś coś ważnego zdziałasz.
 
 Na koniec zasugeruję Ci coś, o czym sam muszę sobie nadal stale przypominać: Jeżeli chcesz coś
-zrobić, ale nie możesz się do tego zabrać, zrób *jakikolwiek pierwszy krok*. Na przykład, jeżeli
-chcesz zacząć się uczyć z jakiejś książki, otwórz tą książkę, albo tylko połóż ją w widocznym
-miejscu. Może nawet zrób to wtedy, kiedy wcale nie zamierzasz jeszcze zacząć. A jeżeli trudno Ci się
-zmusić i do tego, spróbuj zrobić pierwszy krok *w kierunku zrobienia pierwszego kroku*, na przykład
-tylko wspomnij komuś, co "chciałabyś chcieć" zrobić[^1]. Na mnie to chyba czasami działa. To nie da
-*gwarancji* sukcesu, bo *nic* nie może jej dać, ale może zwiększy Twoje szanse[^2].
+zrobić, ale nie możesz się do tego zabrać, zrób *jakikolwiek pierwszy krok*. Nie zastanawiaj się nad
+tym za długo, próbując za pomocą wewnętrznego dialogu *przekonać Się* do działania, bo to rzadko,
+jeśli w ogóle kiedykolwiek działa. Na przykład, jeżeli chcesz zacząć się uczyć z jakiejś książki,
+*otwórz* tą książkę, albo tylko *połóż ją* w widocznym miejscu. Może nawet zrób to wtedy, kiedy
+wcale nie zamierzasz jeszcze zacząć. A jeżeli trudno Ci się zmusić i do tego, spróbuj zrobić
+pierwszy krok *w kierunku zrobienia pierwszego kroku*, na przykład tylko wspomnij komuś, co
+"chciałabyś chcieć" zrobić[^1]. Na mnie to chyba czasami działa. To nie da *gwarancji* sukcesu, bo
+*nic* nie może jej dać, ale może zwiększy Twoje szanse[^2].
+
+A tak mówiąc całkiem szczerze, to - ani moim ani skromnym ani nieskromnym zdaniem - *jedynym*
+sensownym "rozwiązaniem problemu" braku "silnej woli" czy "właściwej motywacji" jest *poddanie
+Się*[^5].
 
 ### Przypisy
 
@@ -185,3 +191,5 @@ tylko wspomnij komuś, co "chciałabyś chcieć" zrobić[^1]. Na mnie to chyba c
 
 [^4]: Pracownicy naukowi zadziwiająco rzadko też *notują*, kiedy słuchają wystąpień lub uczestniczą
     w dyskusjach naukowych, a przecież żaden mózg nie robi się z wiekiem coraz młodszy.
+
+[^5]: γενηθήτω τὸ θέλημά σου
