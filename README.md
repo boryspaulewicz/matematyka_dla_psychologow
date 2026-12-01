@@ -670,6 +670,10 @@ miejscu było napisane `x`, a powinno być `y`.
 Znowu Weronice Chmielik, za znalezienie błędu w rozdziale 5 (zamiast `2` miało być `dziesiec`) i wykrycie
 mylącego fragmentu dotyczącego "samodzielności" pewnego fragmentu kodu.
 
+I jeszcze raz Weronice Chmielik, za znalezienie w rozdziale 6 fragmentu, w którym zbyt swobodnie
+posłużyłem się terminem technicznym "spójnik logiczny", nazywając spójnikami logicznymi również
+kwantyfikatory. 
+
 [Informacja chce być wolna.](https://en.wikipedia.org/wiki/Information_wants_to_be_free)
 
 <hr>
