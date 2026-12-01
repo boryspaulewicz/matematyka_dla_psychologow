@@ -4,15 +4,15 @@
 <br/> <br/> <br/>
 
 To *nie* jest książka o liczbach, geometrii, czy rozwiązywaniu zadań rachunkowych, choć oczywiście i
-liczby i geometria i zadania rachunkowe czasem się w niej pojawiają. Ta książka jest przede
-wszystkim o tym, jak można próbować lepiej *zrozumieć siebie i innych* za pomocą *konsekwentnego i
-swobodnego dialogu*, w tym również uzewnętrznionego dialogu wewnętrznego, polegającego na łączeniu
-na różne sposoby pewnych uniwersalnie użytecznych, dobrze określonych *punktów widzenia* na
-(jakiekolwiek) to samo, których dostarczają jedne z najbardziej abstrakcyjnych teorii współczesnej
-matematyki. W dodatku pomimo czasami ekstremalnego poziomu abstrakcji, matematyka, którą będziemy
-się tu zajmować, jest technicznie *prostsza* niż niektóre treści matematyczne, z którymi można się
-zapoznać w liceum. To książka o matematyce jako *sztuce życzliwego i sceptycznego wsłuchiwania się w
-siebie* (nawzajem).
+liczby i geometria i zadania rachunkowe czasem się pojawiają. Ta książka jest przede wszystkim o
+tym, jak można próbować lepiej *zrozumieć siebie i innych* za pomocą *konsekwentnego i swobodnego
+dialogu*, w tym również *uzewnętrznionego dialogu wewnętrznego*, polegającego na łączeniu na różne
+sposoby pewnych uniwersalnie użytecznych, dobrze określonych *punktów widzenia* na (jakiekolwiek) to
+samo, których dostarczają jedne z najbardziej abstrakcyjnych teorii współczesnej matematyki. W
+dodatku pomimo czasami ekstremalnego poziomu abstrakcji, matematyka, którą będziemy się tu zajmować,
+jest często technicznie *prostsza* niż ta, z którą można się zapoznać w liceum. To przede wszystkim
+książka o matematyce rozumianej jako *sztuka życzliwego i sceptycznego wsłuchiwania się w siebie*
+(nawzajem).
 
 <hr>
 
@@ -59,12 +59,12 @@ to, żeby sprawniej i z większą przyjemnością radzić sobie z abstrakcyjnym 
 ... **matematyka to żywa, w przeciwieństwie do psychologii stale gwałtownie rozwijająca się
 dyscyplina**, *w której nie chodzi tylko, a nawet przede wszystkim, o liczby, obiekty geometryczne i
 rozwiązywanie zadań rachunkowych, tylko o* **mechanicznie sprawdzalne, konsekwentne i twórcze
-rozumowanie o czymkolwiek i na wiele sposobów**.
+rozumowanie o czymkolwiek na wiele różnych sposobów**.
 
-Zawsze, kiedy zmieniamy punkt widzenia, stajemy się w pewnym stopniu kimś innym, rozpoczynając w ten
+Zawsze kiedy zmieniamy punkt widzenia, stajemy się w pewnym stopniu kimś innym, rozpoczynając w ten
 spo*sób* wewnętrzny dialog co najmniej dwóch o*sób* (a gdy zaczyna Się rymować, ten dialog staje się
 co najmniej duetem). Jednak w każdej nietrywialnej rozmowie może łatwo dojść do nieporozumienia -
-między sobą i (nieco inną, choćby dlatego, że późniejszą o)sobą, lub niezrozumienia się nieco
+między sobą i (nieco inną, choćby dlatego, że późniejszą o)sobą, lub niezrozumienia Się nieco
 bardziej odrębnych osób. Okazuje się, że współczesna matematyka, *zwłaszcza* ta najbardziej
 abstrakcyjna, może w tym pomóc.
 
@@ -92,8 +92,8 @@ okazji, kiedy macie choćby tylko cień wątpliwości, zadawali osobom prowadzą
 dotyczące statystyki i metodologii badań, pytanie o to *dlaczego* te osoby twierdzą lub sugerują to,
 co twierdzą lub sugerują. A gdy jako odpowiedź usłyszycie coś w rodzaju "bo tak się robi", albo "to
 zbyt skomplikowane, żeby można to było wyjaśnić na zajęciach", przypominajcie proszę tym *pracującym
-za publiczne pieniędze* osobom, że taka odpowiedź ma coś wspólnego z postawą naukową tylko w tym
-znaczeniu, że jest jej *przeciwieństwem*!
+za publiczne pieniędze* osobom, że taka odpowiedź ma coś wspólnego z postawą naukową *tylko* w tym
+znaczeniu, że jest jej *przeciwieństwem*.
 
 <hr>
 
@@ -103,41 +103,40 @@ piękna.
 
 **Dlaczego studenci psychologii albo psychologowie akademiccy mieliby zaczynać naukę podstaw
 matematyki akurat od teorii typów i teorii kategorii?** Po pierwsze dlatego, że to jest *możliwe*, a
-jest możliwe, bo opanowanie podstaw tych teorii nie wymaga *żadnych* prerekwizytów i jednocześnie
-każda z tych teorii dostarcza podstaw dla całej matematyki. Mówiąc dokładniej, "za", albo "przed",
-albo "pod" teorią kategorii jest już tylko (działająca intuicyjnie) logika, a teoria typów jest
-językiem samowystarczalnym, bo logika jest jej częścią. Po drugie dlatego, że w pewnym sensie
-*ludzie myślą w teorii typów i teorii kategorii*. Teoria typów to pewna bardzo ekspresyjna i
-uniwersalnie ważna *logika*, a więc zmechanizowane *rozumowanie*, i *programowanie*, czyli pewien
-*dialog*, chociaż w tym przypadku z komputerem, *w jednym*. Teoria kategorii to z kolei między
-innymi teoria dopasowania między różnymi sposobami opisu, albo uniwersalne narzędzie konsekwentnego
-i elastycznego operowania różnymi punktami widzenia na to samo. Albo uniwersalna teoria modularnego
-działania (w końcu na tą \{między innymi\} teorię wieloaspektowości też można popatrzeć
-wieloaspektowo). Wreszcie po trzecie dlatego, że teorii typów można się uczyć tak jak każdego innego
-języka programowania, bo to nie tylko jeden z dostępnych języków podstawowych matematyki, ale
-również pełnowartościowy język programowania.
+jest możliwe, bo opanowanie podstaw tych teorii nie wymaga *żadnych* prerekwizytów, a każda z tych
+teorii dostarcza podstaw dla całej matematyki. Mówiąc dokładniej, "za", albo "przed", albo "pod"
+teorią kategorii jest już tylko (działająca intuicyjnie) logika (klasyczna), a teoria typów jest
+językiem samowystarczalnym, bo logika (intuicjonistyczna) jest jej częścią. Po drugie dlatego, że w
+pewnym sensie *ludzie myślą i działają w językach teorii typów i teorii kategorii*.
 
-**O korzystaniu ze sztucznej "inteligencji"**: Nie używam, bo nie lubię, a nie lubię, bo taki na
-przykład ChatGPT to, o ile wiem, monstrualna, żarłoczna papuga, która bezmyślnie powtarza co
+Teoria typów to pewna bardzo ekspresyjna i uniwersalnie ważna *logika*, a więc zmechanizowane
+*rozumowanie*, ale to też *programowanie*, czyli pewien *dialog*, chociaż w tym przypadku z
+komputerem, *w jednym*. Teoria kategorii to z kolei między innymi teoria dopasowania między różnymi
+sposobami opisu, albo uniwersalne narzędzie konsekwentnego i elastycznego operowania różnymi
+punktami widzenia na to samo. Albo teoria (aktywnego) *strukturalizowania* (zamiast statycznych
+*struktur*). Albo uniwersalna teoria modularnego działania (w końcu na tą \{między innymi\} teorię
+wieloaspektowości też można popatrzeć wieloaspektowo).
+
+**O korzystaniu ze sztucznej "inteligencji"**: Raczej nie używam, bo nie lubię, a nie lubię, bo taki
+na przykład ChatGPT to, o ile wiem, monstrualna, żarłoczna papuga, która bezmyślnie powtarza co
 usłyszała, na masową skalę łamiąc przy okazji prawa autorskie, i która dodaje "od siebie" tylko
-mniej lub bardziej przypadkową zmienność. Poza tym może i przydaje się to monstrum na przykład do
-tworzenia, zwykle gładkiej i poprawnej, ale jednocześnie płaskiej i generycznej prozy, albo do
-innych tego typu rzeczy, ale w tym, w czym to się sprawdza, sam chciałbym być coraz lepszy. Dlatego
-pomysł, żeby używać tego rodzaju narzędzi do "wyjaśniania" sensu stawiającego opór tekstu, który
-zamiast tego można by potraktować jako okazję do rozwijania - niezwykle cennej i wymagającej
-nieustannego ćwiczenia - umiejętności *czytania ze zrozumieniem*, albo żeby używać tego do
-*pisania*, zamiast traktować pisanie jako okazję by *lepiej zrozumieć siebie*, jest moim zdaniem w
-najwyższym stopniu *dystopijny*.
+mniej lub bardziej przypadkową zmienność. Poza tym chociaż przydaje się to monstrum do rozmaitych
+mniej lub bardziej skomplikowanych rzeczy, to jednak w tym, w czym to się sprawdza, sam chciałbym
+być coraz lepszy. Dlatego pomysł, żeby używać tego rodzaju narzędzi do "wyjaśniania" sensu
+stawiającego opór tekstu, który zamiast tego można by potraktować jako okazję do rozwijania -
+niezwykle cennej i wymagającej nieustannego ćwiczenia - umiejętności *czytania ze zrozumieniem*,
+albo żeby używać tego do *pisania*, zamiast traktować pisanie jako okazję by *lepiej zrozumieć
+siebie*, jest moim zdaniem w najwyższym stopniu *dystopijny*.
 
 **O formie żeńskiej**: Jak można się dowiedzieć z rozdziału pierwszego, na początku pisałem używając
 form mieszanych w rodzaju mógłbyś/mogłabyś, ale to się szybko stało uciążliwe, dlatego zdecydowałem,
-że skoro zdecydowana większość studentów psychologii to studentki, a nie studenci, będę się zwracał
-do Czytelniczki. Miałem jednak w związku z tym długo wątpliwości dotyczące tonu. Dlatego na wypadek,
-gdyby zdarzało mi się sprawiać [niewłaściwe wrażenie](https://pl.wikipedia.org/wiki/Mansplaining),
-wyjaśniam: Sam chciałbym, żeby ktoś pisał do mnie w ten sposób i o takich sprawach, gdy byłem
-studentem. Może odpowiadałaby mi wtedy bardziej forma męska, ale forma żeńska też by mi nie
-przeszkadzała i zdaje się, że nie przeszkadza czytelni(cz)kom. A poza tym piszę też w pewnym sensie
-do przyszłej psychologii, która jest przecież Kobietą.
+że skoro większość studentów psychologii to studentki, będę się zwracał do Czytelniczki. Miałem
+jednak w związku z tym długo wątpliwości dotyczące tonu. Dlatego na wypadek, gdyby zdarzało mi się
+sprawiać [niewłaściwe wrażenie](https://pl.wikipedia.org/wiki/Mansplaining), wyjaśniam: Sam
+chciałbym, żeby ktoś pisał do mnie w ten sposób i o takich sprawach, gdy byłem studentem. Może
+odpowiadałaby mi wtedy bardziej forma męska, ale forma żeńska też by mi nie przeszkadzała i zdaje
+się, że nie przeszkadza czytelni(cz)kom. A poza tym piszę też w pewnym sensie do przyszłej
+psychologii, która  - podobnie jak burza, wniosna i łódź - jest przecież Kobietą.
 
 **O (czasem nad)używaniu pisma pochyłego**: Może porównaj, jak Ci się czyta te dwa fragmenty (które
 napisałem w stylu celowo nieludzkim i które nie oddają charakteru tego tekstu!):  
@@ -153,14 +152,14 @@ ze słów składających się na to zdanie warto zwrócić szczególną uwagę?
 **O powtarzaniu się**: Nie da się ukryć, powtarzam się w tej książce, a niektóre rzeczy powtarzam
 *wiele* razy. I nie zamierzam nikogo za to przepraszać. Jeżeli [powtarzanie jest matką
 wiedzy](https://pl.wiktionary.org/wiki/repetitio_est_mater_studiorum) (i rozumienia), to moim
-zdaniem powtarzanie *się* jest jej (i jego) ojcem. Dla kogoś, komu nie są już potrzebne, takie
+zdaniem powtarzanie *Się* jest jej (i jego) ojcem. Dla kogoś, komu nie są już potrzebne, takie
 wymuszone powtórki będą pewnie co najwyżej źródłem sporadycznej irytacji; dla kogoś, kto ich
 potrzebuje, ich niedobór może być przyczyną poddania się w wysiłkach zrozumienia o co chodzi.
 
 **O (licznych \{w tym również zagnieżdżonych ⟨a nawet dwukrotnie zagnieżdżonych⟩}) nawiasach**:
 Oficjalny powód jest taki, że ponieważ wszystko staram się tłumaczyć wolno, nie omijając przy tym
-szczegółów i - jak już wspomniałem - często się powtarzam, a zadań jest (nawet bardzo) mało, to
-wydaje mi się, że ten tekst powinien stawiać pewien opór i zachęcać tak do robienia własnych
+szczegółów i - jak już wspomniałem - często się powtarzam, a zadań jest tu (nawet bardzo) mało, to
+wydaje mi się, że ten tekst powinien stawiać pewien opór i zachęcać tym oporem do robienia własnych
 notatek. Poza tym niektóre wtrącenia mają skłaniać czytelników do przełączania się między różnymi
 sposobami myślenia o tych samych sprawach, co jest zresztą jednym z centralnych tematów całej
 książki. Nie chodzi mi wtedy o to, żeby zatrzymać się i dłużej zastanowić nad tym, co się pojawia w
@@ -200,13 +199,13 @@ metamatematyki.
 Po omówieniu podstaw logiki zdań i wprowadzeniu elementów logiki predykatów zaczynam w coraz
 większym stopniu polegać na teorii kategorii i na kategoryjnym sposobie myślenia o algebrach
 abstrakcyjnych. Korzystając z tych narzędzi pokazuję, posługując się w tym celu przykładami z
-codziennego życia i z psychologii, w jaki sposób można patrzeć z tej abstrakcyjnej perspektywy na
-zachowanie i myślenie, i jednocześnie jak perspektywa psychologiczna może pomóc zrozumieć tą
-abstrakcyjną perspektywę, a przez to lepiej nad nią zapanować. Równolegle wprowadzam też kolejne
-brakujące elementy logiki predykatów wyższego rzędu i objaśniam wybrane zagadnienia dotyczące
-programowania. Po omówieniu polimorfizmu ad-hoc, w coraz większym stopniu ważnym źródłem przykładów
-zaczyna być psychologia, a matematyka w coraz większym stopniu staje się przede wszystkim narzędziem
-służącym do metateoretycznych badań podstaw psychologii.
+codziennego życia i z psychologii (jest jakaś różnica?), w jaki sposób można patrzeć z tej
+abstrakcyjnej perspektywy na zachowanie i myślenie, i jednocześnie jak perspektywa psychologiczna
+może pomóc zrozumieć tą abstrakcyjną perspektywę, a przez to lepiej nad nią zapanować. Równolegle
+wprowadzam też kolejne brakujące elementy logiki predykatów wyższego rzędu i objaśniam wybrane
+zagadnienia dotyczące programowania. Po omówieniu polimorfizmu ad-hoc, w coraz większym stopniu
+ważnym źródłem przykładów zaczyna być psychologia, a matematyka w coraz większym stopniu staje się
+przede wszystkim narzędziem służącym do metateoretycznych badań podstaw psychologii.
 
 Planowana druga część tej ksiażki ma z kolei zawierać wprowadzenie do wnioskowania przyczynowego i
 wnioskowania statystycznego w wersjach bayesowskiej i częstościowej. Korzystając z tych narzędzi
@@ -226,14 +225,16 @@ treści o charakterze matematycznym i jest jednocześnie pełnowartościowym ([f
 czystym](https://pl.wikipedia.org/wiki/Programowanie_funkcyjne)) językiem programowania. W dodatku
 to nie jest jakiś tam kolejny taki język, tylko taki, którego składnia kształtowała się stopniowo
 jako rezultat badań dotyczących podstaw matematyki, prowadzonych przez wybitnych matematyków i
-filozofów przeszłości. Ale teoria typów także dlatego, że być może najciekawszym i najważniejszym
-zastosowaniem matematyki w psychologii *nie* jest moim zdaniem wcale testowanie hipotez
-statystycznych ani wnioskowanie przyczynowe. Według mnie *nie* jest nim również formalizacja
-wyrażonych w języku naturalnym teorii lub modeli psychologicznych w postaci matematycznych modeli
-rozmaitych zjawisk. Być może najważniejszym zastosowaniem matematyki we współczesnej psychologii
-jest w mojej ocenie *formalizacja rozumowań*, które psychologowie wyrażają często nieczytelnie i
-niejasno w swoich publikacjach. A teoria typów wyposażona w [typy
-zależne](https://en.wikipedia.org/wiki/Dependent_type) jest wydaje mi się czymś najbliższym, co
+filozofów przeszłości.
+
+Ale teoria typów także dlatego, że być może najciekawszym i najważniejszym zastosowaniem matematyki
+w psychologii *nie* jest moim zdaniem wcale testowanie hipotez statystycznych ani wnioskowanie
+przyczynowe. Według mnie *nie* jest nim również formalizacja wyrażonych w języku naturalnym teorii
+lub modeli psychologicznych w postaci matematycznych modeli rozmaitych zjawisk. Być może
+najważniejszym zastosowaniem matematyki we współczesnej psychologii jest w mojej ocenie
+*formalizacja rozumowań*, które psychologowie wyrażają często nieczytelnie i niejasno w swoich
+publikacjach. A teoria typów wyposażona w [typy
+zależne](https://en.wikipedia.org/wiki/Dependent_type) jest, wydaje mi się, czymś najbliższym, co
 obecnie mamy, do realizacji wizji[^2], którą
 [Russell](https://pl.wikipedia.org/wiki/Bertrand_Russell) przedstawił w wykładzie zatytułowanym
 *Logika jako istota filozofii* w 1914 roku w Londynie, a który w wersji przetłumaczonej na język
@@ -258,25 +259,25 @@ niż umiem.
 **Piszę tą (tę[^3]) książkę w taki a nie inny sposób**, to jest posyłając czasem mniejsze a czasami
 większe zmiany i poprawki do publicznie dostępnego repozytorium GitHuba, bo dzięki temu publicznie
 dostępna historia zachodzących zmian może być ilustracją sposobu, w jaki zacząłem ostatnio myśleć o
-[zachowaniu i *zachowywaniu Się*]](./rozdzialy/R03_Do_czego_autor_zmierza.md).
+[zachowaniu i *zachowywaniu Się*](./rozdzialy/R03_Do_czego_autor_zmierza.md).
 
 Akt pisania książki jest co prawda długim, ale jednak w pewnym sensie pojedynczym aktem zachowania,
 choćby dlatego, że można orientacyjnie wskazać początek i koniec tego procesu. Jest w dodatku aktem
 *w ramach którego*, dzięki stałej autorefleksji (a może *autor-*re*fleksji*?) i informacjom zwrotnym
-pochodzącym od jej czytelników, zachodzi proces uczenia *się* - choć nie da się powiedzieć
+pochodzącym od jej czytelników, zachodzi proces uczenia *Się* - choć nie da się powiedzieć
 jednoznacznie czego[^4] - i proces odkrywania, czy raczej *ustalania się*, może *chwilowo
 dominującego*, ale nadal z konieczności *nieunikalnego celu*.
 
 Na pewnym poziomie abstrakcji nie ma różnicy między napisaniem całej książki a na przykład tego
-zdania. Na *odpowiednim* poziomie abstrakcji jasno widać strukturalne podobieństwa. Byłoby wskazane,
-gdyby ten proces zaczął być regulowany w większym niż to ma na razie miejsce stopniu na podstawie
-informacji zwrotnych "z zewnątrz", bo zachowania ludzi powstają zwykle w ramach społecznych
-interakcji i nabierają dzięki takim interakcjom (również nieunikalnego) sensu. Na przykład, *to
+zdania. Na *odpowiednim* poziomie abstrakcji jasno widać strukturalne i funkcjonalne podobieństwa.
+Byłoby wskazane, gdyby ten proces zaczął być regulowany w większym niż to ma na razie miejsce
+stopniu na podstawie informacji zwrotnych "z zewnątrz", bo zachowania ludzi powstają zwykle w ramach
+społecznych interakcji i nabierają dzięki takim interakcjom rozmaitych znaczeń. Na przykład, *to
 konkretne zdanie* powstało jako rezultat interakcji wielu bardzo sobie bliskich, bo mających wiele
 wspólnych cech, ale jednak *różnych* osób, bo *różnych wersji tej samej osoby*, z których każda
-istniała tylko *wirtualnie*, bo niedoskonale i fragmentarycznie i tylko przez chwilę. Każda wniosła
-coś do końcowego rezultatu rozwijając albo kwestionując to, co zrobiły te poprzednie (wersje), to
-zaś, co powstało lub uległo w tym procesie przekształceniu, przekazała dalej.
+istniała tylko *wirtualnie*, bo niedoskonale i fragmentarycznie i tylko przez chwilę. Każda z "nich"
+wniosła coś do końcowego rezultatu rozwijając albo kwestionując to, co zrobiły te poprzednie
+(wersje), to zaś, co powstało lub uległo w tym procesie przekształceniu, przekazała dalej.
 
 Trudno mi powiedziec, czy te ostatnie uwagi brzmią dla Ciebie "głęboko" lub "filozoficznie", bo nie
 jestem Tobą, ale niezależnie od tego, czy tak brzmią, czy nie, na zachętę pozostawię tutaj w wersji
@@ -286,11 +287,12 @@ obserwacje zapisać bez znaczącej utraty ich treści w języku formalnym i prze
 że są właściwie *płytkie*?
 
 [*Radosna działalność*](https://www.youtube.com/watch?v=AZzcE04ssoQ) (ang. *fun activity*): Żeby
-zachęcić do lektury jak i dla własnej przyjemności, w różnych miejscach umieściłem linki do treści,
+zachęcić do lektury, jak i dla własnej przyjemności, w różnych miejscach umieściłem linki do treści,
 które nie są blisko związane z tematem. I w przypisach też czasami zjeżdżam troszkę na pobocze. Nie
 ma za co.
 
-Kiedy szukam błędów lub fragmentów do poprawy, chętnie korzystam z oficialnej
+Kiedy szukam błędów lub fragmentów, które można by poprawić (dość łatwo je znaleźć, bo to dotyczy
+ich wszystkich), chętnie korzystam z oficialnej
 [aplikacji](https://play.google.com/store/apps/details?id=com.github.android&hl=en) do przeglądania
 repozytoriów GitHuba, którą mam zainstalowaną w telefonie. Nie da się wtedy co prawda wygodnie
 przełączać na Leana, ale do czytania na wyrywki sprawdza się wspaniale, więc i Tobie ją polecam.
