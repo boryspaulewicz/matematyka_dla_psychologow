@@ -210,7 +210,7 @@ związanych z tym procesem była dla mnie zabawa różnymi mniej lub bardziej sk
 narzędziami teoretycznymi, musiałem jakoś rozwiązać problem polegający na tym, że nie było w okolicy
 żadnych specjalistów, których mógłbym poprosić o pomoc. Gdy czułem, że muszę się w czymś szybko
 podszkolić, szukałem więc najlepszych żyjących autorów zajmujących się tematem, potem zdobywałem,
-nie powiem w jaki sposób (ani nie powiem, czy na przykład z istniejącego już wtedy serwisu
+nie powiem w jaki sposób (ani nie powiem, czy na przykład z działającego wtedy serwisu
 [AvaxHome](https://avaxhome-mirrors.pw/), dla którego istnieją teraz znacznie lepsze
 [alternatywy](http://open-slum.org/)) ich najlepsze książki, przebijałem się przez pierwsze
 kilkadziesiąt stron szukając błędów, po czym pisałem maile. Zwykle w tych mailach wyrażałem szczery
