@@ -89,13 +89,13 @@ związane w oczywisty sposób z główną treścią.
 
 Skoro już o takich sprawach mówię, to opowiem jeszcze, jaką rolę w moim życiu odegrało zapisywanie
 (na kartkach!) spostrzeżeń, pomysłów i pytań. Ponieważ jesteśmy wszyscy istotami skończonymi, nawet
-Ci najbardziej twórczy z nas mogą wpaść tylko na skończoną liczbę dobrych i oryginalnych
-pomysłów. Te przychodzą nam do głowy czasem same, a czasami na skutek zmagania się z jakimś
-problemem czy uczenia się czegoś. Psychologowie zajmujący się twórczością twierdzą - i moje
-doświadczenia wskazują, że mają w tym rację - że pomysły, których się w żaden sposób nie "wyjęło z
-głowy", czy to mówiąc o nich na głos, czy to zapisując, mają tendencję do zalegania, a przez to
-zdają się zajmować umysłową przestrzeń, w której, gdyby w niej było trochę więcej miejsca, mogłoby
-się pojawić coś innego.
+Ci najbardziej twórczy z nas mogą wpaść tylko na skończoną liczbę dobrych i oryginalnych pomysłów.
+Te przychodzą nam do głowy czasem same, a czasami na skutek zmagania się z jakimś problemem czy
+uczenia się czegoś. Psychologowie zajmujący się twórczością twierdzą - i moje doświadczenia
+wskazują, że mają w tym rację - że pomysły, których się w żaden sposób nie "wyjęło z głowy", czy to
+mówiąc o nich na głos, czy to zapisując, mają tendencję do zalegania, a przez to zdają się zajmować
+umysłową przestrzeń, w której, gdyby w niej było trochę więcej miejsca, mogłoby zabłysnąć albo
+chociaż zamigotać coś innego.
 
 To jest jeden dobry powód do zapisywania, ale nie jedyny. Jest też taki, że gdy coś zapisujemy, to
 coś staje się od nas odrębne i nabiera pewnej autonomii. Zapisany pomysł, wątpliwość, albo
