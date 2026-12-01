@@ -46,7 +46,7 @@ takiej odroczonej, ale nadal jeszcze w miarę *łatwej* powtórki zapis pamięci
 że można poczekać znacznie dłużej do następnej *łatwej* powtórki, która jeszcze bardziej utrwala
 zapis, i w ten sposób każda kolejna powtórka daje coraz lepszy skutek.
 
-Dzieje się wtedy, mam wrażenie, jeszcze coś innego. Zapamiętywana treść zdaje się subiektywnie
+Dzieje się też wtedy, mam wrażenie, jeszcze coś innego. Zapamiętywana treść zdaje się subiektywnie
 *kurczyć*, jakby liczne powiązane ze sobą reprezentacje pamięciowe zaczynały w coraz większym
 stopniu tworzyć jedną, zwartą, hierarchiczną strukturę, ułatwiającą szybkie odnajdywanie tego, co
 jest w danej sytuacji najważniejsze. A mówiąc o tym zjawisku z perspektywy stanowiska
