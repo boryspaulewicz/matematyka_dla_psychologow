@@ -16,7 +16,7 @@ wersję dałem doktorantom, którzy chodzili wtedy na moje zajęcia dotyczące w
 i przyczynowego. Dzięki temu (jeszcze raz dziękuję!) spora część studentów wykonała poprawnie
 zadanie, a kilkoro wyraziło zainteresowanie dalszym ciągiem.
 
-Ponieważ wtedy dopiero zaczynałem uczyć się Leana, postanowiłem robić to nadal poprawiając i
+Ponieważ wtedy dopiero zaczynałem uczyć się Leana, postanowiłem robić to nadal, poprawiając i
 rozwijając to, co napisałem. Pisząc wcześniej na zamówienie [wprowadzenie do wnioskowania
 przyczynowego dla psychologów](https://czasopisma.uwm.edu.pl/index.php/pp/article/view/9731/7171)
 (wersja w języku angielskim jest bardziej dopracowana) przekonałem się, po raz kolejny, że to
@@ -200,6 +200,9 @@ tak dumny jak z tego, dlatego często się tym chwalę. Nie wpadłbym na pomysł
 tylko odlegle zbliżonego do tego tekstu, który masz właśnie przed oczami, gdyby nie ta wspaniała
 książka i kontakt z tym niezwykłym człowiekiem. No więc z ambicjami lepiej nie przesadzać; moim
 zdaniem, jak już wspominałem, o sukcesie w tego typu sprawach decyduje *nastawienie* i *czas*.
+
+(a tak między nami, to wydaje mi się, że o *wszystkim, co najistotniejsze*, "decyduje" ostatecznie
+*tylko* Nastawienie)
 
 Skoro mówimy o pożytkach płynących ze znajdywania błędów, może przyda Ci się patent, który odkryłem
 podczas pisania [doktoratu]((./praca_doktorska.pdf)). Ponieważ jedną z większych przyjemności
