@@ -171,36 +171,37 @@ matematyczne mówią jak *powinniśmy* używać między innymi "języka liczbowe
 *faktycznie* używamy.
 
 No dobrze, ale zawsze, gdy *faktycznie* - nieuchronnie popełniając czasem błędy, bo jesteśmy tylko
-ludźmi i składamy się głównie z wody - myślimy (lub mówimy) o liczbach, nasze myślenie, będące
-zresztą pewnego rodzaju *zachowaniem*, jest tym, czy jest, to znaczy właśnie myśleniem o liczbach,
-*o ile przybliża pewne idealne wzorce czy reguły*. Mówiąc ogólnie, *każde zachowanie* jest
-*nierozerwalnie* związane z jakimś mniej lub bardziej określonym standardem poprawności albo
-skuteczności albo adekwatności albo spójności albo czegoś w tym rodzaju.
+ludźmi i składamy się głównie z wody (i
+[nastrojów](https://www.theschooloflife.com/article/we-are-made-of-moods/)) - myślimy (lub mówimy) o
+liczbach, nasze myślenie, będące zresztą pewnego rodzaju *zachowaniem*, jest tym, czy jest, to
+znaczy właśnie myśleniem o liczbach, *o ile przybliża pewne idealne wzorce czy reguły*. Mówiąc
+ogólnie, *każde zachowanie* jest *nierozerwalnie* związane z jakimś mniej lub bardziej określonym
+standardem poprawności albo skuteczności albo adekwatności albo spójności albo czegoś w tym rodzaju.
 
 To, że mówiąc lub myśląc o liczbach popełniamy czasem błędy, nie zmienia faktu, że to są właśnie
 **błędy**. Każdy błąd *jako błąd*, zanim zapiszemy go na przykład jako - dla nas później zrozumiałe,
 bo *pamiętamy, co znaczy* - zero na teście, jest czymś w rodzaju "wektora" w tym znaczeniu, że ma
 wielkość, początek (faktyczna próba wykonania) i koniec (ideał wykonania poprawnego albo
-optymalnego). Faktyczna myśl albo wypowiedź na temat liczb w ogóle *może* być błędna tylko dlatego,
-że *będąc myślą o liczbach* jest *nierozerwalnie związana z pewnym wzorcem logicznej poprawności*,
+optymalnego). Faktyczna myśl albo wypowiedź na temat liczb w ogóle *może* być błędna *tylko*
+dlatego, że *będąc myślą o liczbach* jest *nierozerwalnie związana z pewnym wzorcem poprawności*,
 który taka faktyczna myśl albo wypowiedź lepiej lub gorzej *fizycznie przybliża* czy *realizuje* czy
-*spełnia*. Podobnie kupić chleb albo zawiązać sznurowadła można *nieskutecznie*, *nieoptymalnie*,
-lub *niekonsekwentnie* tylko dlatego, że istnieje nierozerwalnie związany pojęciowo z tymi
-zachowaniami, przynajmniej jako *teoretyczna możliwość*, (być może parametryczny) poprawny i spójny,
-a może nawet w jakimś sensie optymalny sposób kupowania chleba czy wiązania sznurowadeł.
+*spełnia*. Podobnie kupić chleb albo zawiązać sznurowadła można nieskutecznie, nieoptymalnie, lub
+niekonsekwentnie *tylko* dlatego, że istnieje nierozerwalnie związany pojęciowo z tymi zachowaniami,
+przynajmniej jako *teoretyczna możliwość*, (być może parametryczny) poprawny i spójny, a może nawet
+w jakimś sensie optymalny sposób kupowania chleba czy wiązania sznurowadeł.
 
 I to jest cecha wszystkich bez wyjątku *działań celowych* po prostu dlatego, że każde działanie
 celowe - również nieskuteczne, błędne czy nieoptymalne działanie celowe - *jest określone przez
 cel*. No a działania celowe, rozumiane jako *zachowania*, szczególnie zaś to, w jaki sposób, kiedy,
-i do jakiego stopnia są (nie)poprawne, (nie)skuteczne, albo (nie)optymalne, to *centralny przedmiot
-zainteresowania psychologii*.
+i do jakiego stopnia są (nie)poprawne, (nie)skuteczne, albo (nie)optymalne, to dokładnie *centralny
+przedmiot zainteresowania psychologii*.
 
 Ktoś, kto używałby słów dotyczących liczb w sposób całkowicie niezwiązany z tymi idealnymi wzorcami,
-albo "oficjalnymi" matematycznymi regułami, *nie zachowywałby się w sposób polegający na mówieniu o
-liczbach*, a więc *nie mówiłby o liczbach*, tylko *wydawał pewne dźwięki*, być może o innym
-znaczeniu. A poza tym niby w jaki sposób *tworzymy* wszelką matematykę, jeśli nie poprzez
-*odkrywanie* (zauważyłaś, co tu zrobiłem?) idealnych wzorców czy regularności w naszych własnych,
-najczęściej werbalnych zachowaniach?
+albo "oficjalnymi" matematycznymi regułami, *z perspektywy obserwatora zewnętrznego nie zachowywałby
+się w sposób polegający na mówieniu o liczbach*, a więc *nie mówiłby o liczbach*, tylko *wydawał
+pewne dźwięki*, być może o innym znaczeniu. A poza tym niby w jaki sposób *tworzymy* wszelką
+matematykę, jeśli nie poprzez *odkrywanie* (zauważyłaś, co tu zrobiłem?) idealnych wzorców czy
+regularności w naszych własnych, najczęściej werbalnych zachowaniach?
 
 Taka zagadka.
 
@@ -218,9 +219,9 @@ wykonać następne zadanie, a później ewentualnie wróć do tego*.
 <hr>
 
 I pamiętaj proszę, że nie można skutecznie postanowić skończyć żadnego zadania, skutecznie można
-jedynie *postanowić zacząć*. Można to zrobić skutecznie, bo takie postanowienie jest już pierwszym -
-i najważniejszym - krokiem na drodze do znalezienia rozwiązania; reszta zależy od nas tylko
-częściowo. Każdy rzeczywisty umysł jest zawsze umysłem początkującego.
+jedynie *postanowić zacząć*. Można to zrobić skutecznie, bo samo to postanowienie jest już pierwszym
+- i najważniejszym - krokiem na drodze do znalezienia rozwiązania; reszta zależy od nas tylko
+częściowo. Każdy *rzeczywisty* umysł jest zawsze umysłem *początkującego*.
 
 <hr>
 
@@ -266,10 +267,11 @@ jednocześnie, a w przypadku teorii matematycznych trzeba opanować notację i t
 abstrakcyjne reguły (twierdzenia, aksjomaty i zwykłe definicje), a także sposoby, w jaki można te
 reguły stosować w różnych sytuacjach, w tym również do rozwiązywania problemów *nie*matematycznych.
 Wygląda na to, że aby *zrozumieć dlaczego* te teorie są tak a nie inaczej skonstruowane, trzeba
-czasem *najpierw* dobrze *poznać ich podstawy*, a nie odwrotnie. Być może dałoby się je przedstawiać
-objaśniając najpierw celowość *każdego* wprowadzanego elementu w sposób zrozumiały dla
-początkujących, ale jak dotąd nie spotkałem się z żadnym przykładem udanego zastosowania takiego
-podejścia.
+czasem *najpierw* dobrze *poznać ich podstawy*, a nie odwrotnie. Na skutek *samego przyzwyczajenia
+się* do pewnych formalnych reguł, niektóre wątpliwości, które się pojawiają na początku, *same
+przestają być zrozumiałe*. Być może dałoby się jeprzedstawiać teorie matematyczne objaśniając
+najpierw celowość *każdego* wprowadzanego elementu w sposób zrozumiały dla początkujących, ale jak
+dotąd nie spotkałem się z żadnym przykładem udanego zastosowania takiego podejścia.
 
 Od kilku lat prowadzę dla doktorantów zajęcia dotyczące wnioskowania przyczynowego i bayesowskiego.
 Nie będzie przesadą jeśli powiem, że zapisują się na nie wspaniali studenci. Tacy, którzy wydają mi
@@ -299,7 +301,7 @@ które (wyobrażam sobie, że) *umawiamy się bez uzasadnienia*:
 3. Jeżeli *x* i *y* to *zdarzenia*, to *p(x, y) = p(y, x)*.
 
 Niektóre symbole i terminy techniczne matematyki, to jest *=*, *funkcja*, *liczba* i *para*
-(uporządkowana) traktujemy tutaj jako część wspólnej wiedzy zastanej. Właściwie z pierwszych dwóch
+(uporządkowana), traktujemy tutaj jako część wspólnej wiedzy zastanej. Właściwie z pierwszych dwóch
 reguł nie będziemy korzystać jawnie, więc jeśli chcesz, możesz się skupić tylko na regule trzeciej.
 
 Być może przyszła Ci do głowy narzucająca się interpretacja symboli *zdarzenie* i *p*. Jeżeli tak,
@@ -328,9 +330,9 @@ Jeżeli wykonałaś poprawnie wszystkie te *trywialne*, *mechaniczne* operacje, 
 podstawianiu pewnych wyrażeń w miejsce innych wyrażeń zgodnie z kilkoma prostymi regułami, to udało
 Ci się udowodnić nieznacznie uproszczoną wersję twierdzenia Bayesa. W dodatku zrobiłaś to już po raz
 drugi, bo ten dowód i poprzedni *jako formalne dowody* różniły się tylko nazwami stałych, czyli
-sposobem zapisu, a takie różnice są w matematyce *nieistotne* (choć mają znaczenie praktyczne). Moim
-studentom, kiedy udowadniają w ten (drugi) sposób to twierdzenie po raz pierwszy w życiu, nie
-zajmuje to więcej niż 15 minut.
+sposobem zapisu, a takie różnice są w matematyce *nieistotne* (choć mają znaczenie praktyczne, czyli
+są *bardzo* istotne). Moim studentom, kiedy udowadniają w ten (drugi) sposób to twierdzenie po raz
+pierwszy w życiu, nie zajmuje to więcej niż 15 minut.
 
 Zwróć przy okazji uwagę, że udowodniłaś to twierdzenie ani nie przytaczając, ani nie odnosząc się do
 żadnych konkretnych *zdarzeń*, ani nie obliczając żadnych wartości funkcji *p*. Czy widzisz, że o to
@@ -370,7 +372,7 @@ coś więcej. I wtedy wyjaśniła, że "czuła się jak małpa". Moim zdaniem m�
 *sprawdzenie* poprawności dowodu, to czynności *mechaniczne*. A skoro to są czynności mechaniczne,
 to znaczy, że można zarówno *skonstruować* dowód *według instrukcji* (ale nie *znaleźć*), jak i
 *sprawdzić* go, *nie rozumiejąc sensu dowiedzionego twierdzenia*. Wynika stąd, że sama *znajomość
-dowodu mówi niewiele*, a często może nawet *nic*, o znaczeniu dowiedzionego zdania.
+dowodu mówi niewiele*, a często może nawet *nic*, o **znaczeniu** dowiedzionego zdania.
 
 Żeby zrozumieć co *znaczy* dane zdanie, trzeba go po prostu *używać*, dowodząc za jego pomocą
 *innych* zdań lub rozwiązując jakieś problemy i poznając w ten sposób jego *konsekwencje*. Dlatego
@@ -386,13 +388,13 @@ Od chwili, w której jakieś matematyczne zdanie zostało formalnie udowodnione,
 było, jest i zawsze już będzie prawdziwe, chociaż *tylko* w tym znaczeniu, że jest *nieuchronną
 konsekwencją określonych reguł językowych*. Od tego momentu o samym dowodzie, to jest o jego
 konkretnej strukturze, możemy spokojnie *zapomnieć*, chyba, że chcemy skorzystać z tej struktury
-jako ze wskazówki podczas poszukiwania innego dowodu. Liczy się przede sam fakt, że dowód danego
+jako ze wskazówki podczas poszukiwania innego dowodu. Liczy się przede sam *fakt*, że dowód danego
 zdania *istnieje*.
 
 ## Jeszcze bardziej pedantycznie
 
 Przeprowadzimy teraz ten sam dowód jeszcze raz, ale inaczej. Byłoby wspaniale, gdybyś nie czytała
-tego fragmentu zanim nie przeprowadzisz dowodu według poprzednich wskazówek, z dwóch powodów. Po
+tego fragmentu, zanim nie przeprowadzisz dowodu według poprzednich wskazówek, z dwóch powodów. Po
 pierwsze, chciałbym, żebyś mogła dzięki temu lepiej poczuć różnicę między przeprowadzeniem tego
 samego dowodu w sposób (jak wcześniej) mniej lub (jak teraz) bardziej *jawny*. A po drugie,
 chciałbym, żebyś poczuła, że robiąc coś po raz kolejny po krótkiej przerwie możesz doświadczyć
@@ -410,8 +412,8 @@ o tym, jakie są *warunki stosowalności* tych reguł, tylko żeby to było moż
 w tekście*. Dzięki temu będziemy mogli stosować te reguły jeszcze bardziej *bezmyślnie*, co nas
 odciąży poznawczo i zmniejszy ryzyko błędu niemal do zera. Ale jest też głębszy powód - w ten sposób
 będziemy mogli *zobaczyć jako jawnie zapisane w tekście coś, co wcześniej niejawnie działało w nas*,
-a mówiąc dokładniej co *pamiętaliśmy lub wyobrażaliśmy sobie i co staraliśmy się przybliżać swoim
-zachowaniem*.
+a mówiąc dokładniej, co *pamiętaliśmy lub wyobrażaliśmy sobie i co staraliśmy się przybliżać swoim
+działaniem*.
 
 Reguła 1. Jeżeli *x* i *y* to zdarzenia, to *p(x, y) = p(y, x)*.
 
@@ -432,15 +434,15 @@ czy formalne - jak zwał, tak zwał - konsekwencje reguł to również pewnego r
 to są *fizyczne skutki działania zgodnego z tymi regułami*. Będziemy korzystać z tej wieloznaczności
 słowa "konsekwencja", żeby zobaczyć pewne głębokie podobieństwa.
 
-Korzystając z dwóch zapisanych wyżej reguł skonstruujemy teraz nowe, stosunkowo samowystarczalne
+Korzystając z dwóch zapisanych wyżej reguł, skonstruujemy teraz nowe, stosunkowo samowystarczalne
 narzędzie językowe, które będzie regułą (albo zasadą, wzorcem, procesem, czy twierdzeniem - jak
 zwał, tak zwał) będącą ich (nieuchronną) konsekwencją. To będzie nieuchronna konsekwencja w tym
 znaczeniu, że *nie da się, poprawnie stosując zasady języka polskiego, stosować obydwie reguły i
-odrzucić tą nową regułę*. Inaczej mówiąc, *nie istnieje zachowanie* polegające na akceptacji dwóch
-pierwszych reguł i odrzuceniu tej nowej, trzeciej. Można oczywiście *zadeklarować*, że zaakceptowało
-się pierwsze dwie reguły i odrzuciło tą trzecią, ale takie deklaracje byłyby *puste* i nie
-składałyby się na *faktyczny* akt jednoczesnej akceptacji dwóch pierwszych reguł i odrzucenia
-trzeciej.
+odrzucić tą nową regułę*. Inaczej mówiąc, z powodów, powiedzmy, że "regularnych", *nie istnieje
+zachowanie* polegające na jednoczesnej akceptacji dwóch pierwszych reguł i odrzuceniu tej nowej,
+trzeciej. Można oczywiście *zadeklarować*, że zaakceptowało się pierwsze dwie reguły i odrzuciło tą
+trzecią, ale takie deklaracje byłyby *puste* i nie składałyby się na *faktyczny* akt jednoczesnej
+akceptacji dwóch pierwszych reguł i odrzucenia trzeciej.
 
 Za to istnieje, o czym przekonasz się za chwilę doświadczalnie, albo co udowodnię Ci zaraz
 fizycznie, zachowanie polegające na akceptacji wszystkich trzech reguł.
@@ -451,9 +453,9 @@ Reguła 3. Niech *a* i *b* będą zdarzeniami.
 Ponieważ przyjmujemy tutaj, to znaczy w tym miejscu konstruowanej właśnie nowej (konsekwentnej)
 wypowiedzi, że *a* i *b* to zdarzenia, to do obydwu symboli możemy zastosować reguły 1 i 2.
 
-Korzystając z reguły 1 przez podstawianie *a* za *x* i *b* za *y* możemy uzyskać konsekwencję, czyli
-zarazem *logiczny wniosek* i *skutek działania* polegającego na poprawnym zastosowaniu tej reguły, w
-postaci wyrażenia (będącego akurat dla nas zdaniem) *p(a, b) = p(b, a)*.  
+Korzystając z reguły 1 przez podstawianie *a* za *x* i *b* za *y* możemy uzyskać konsekwencję,
+czyli zarazem *logiczny wniosek* i *skutek działania polegającego na* (poprawnym) *zastosowaniu* tej
+reguły, w postaci wyrażenia (będącego akurat dla nas zdaniem) *p(a, b) = p(b, a)*.  
 
 Korzystając w taki sam sposób z reguły 2 możemy uzyskać, jako dwa wnioski czyli skutki poprawnego
 zastosowania tej reguły przez nas, zdania *p(a|b) \* p(b) = p(a, b)* i *p(b|a) \* p(a) = p(b, a)*.
@@ -491,7 +493,7 @@ Wreszcie, stosując po raz kolejny tą samą regułę, uzyskujemy zdanie:
 
 *p(a|b) \* p(b) = p(b|a) \* p(a)*
 
-I na tym etapie się zatrzymamy, żeby zapytać - *co tu się właściwie dzieje?*
+I na tym etapie się zatrzymamy, żeby zapytać: *co tu się właściwie dzieje?*
 
 Pisząc to wszystko zakładałem, że oboje jesteśmy (wystarczająco) kompetentnymi użytkownikami języka
 polskiego. Dlatego pewnymi słowami czy wyrażeniami posługujesz się *praktycznie* tak samo jak ja, a
@@ -504,10 +506,12 @@ słowie "to" mamy - być może parametryczny, jak w regułach 1 i 2 - rezultat z
 wniosek i zarazem potencjalny rezultat naszego wspólnego działania według tej reguły.
 
 Zwróć proszę uwagę, bo to też ma ścisły związek z matematyką i programowaniem, że ten rezultat jest
-tylko *potencjalnym* skutkiem naszego *regularnego* (i *celowego*) *działania*, bo mimo tego, źe
-(*nieuchronnie*) *ograniczają* nas rozmaite reguły, oboje *mamy wybór*.
+tylko *potencjalnym* (albo "implicitnym") skutkiem naszego *regularnego* (i *celowego*) *działania*,
+bo mimo tego, źe (*nieuchronnie*) *ograniczają* nas rozmaite reguły, oboje *mamy wybór*. Te reguły
+mówią tak naprawdę tylko i wyłącznie czego *nie da się zrobić w jakiś sposób*; wyznaczają *granice
+spójności*, ale *nigdy* nie mówią *co robić*.
 
-No więc oboje mamy - niekoniecznie wolny! - wybór, a jednak pisząc to wszystko mogłem być niemal
+No więc oboje "mamy" - niekoniecznie wolny! - "wybór", a jednak pisząc to wszystko mogłem być niemal
 pewien, że zgodzisz się z niektórymi zapisanymi przeze mnie wnioskami. Bo to są jednocześnie
 psychologiczne, logiczne i fizyczne konsekwencje przeczytania ze zrozumieniem niektórych fragmentów.
 O ile oczywiście wcześniej zaakceptowałaś, przynajmniej warunkowo, zaproponowane reguły.
@@ -518,16 +522,16 @@ Mogłem to przewidzieć, ponieważ *jedynym możliwym* sposobem, w jaki mogłaby
 *mieć wspólny język* czy *mówić we wspólnym języku* znaczy to samo, co *stosować się do pewnych
 wspólnych reguł* (dotyczących posługiwania się wyrażeniami w tym języku).
 
-Niektóre reguły, takie jak te, które nazywamy przechodniością i zwrotnością relacji równości, można
-stosować do niemal dowolnych (poprawnych) wyrażeń, a inne wymagają wyrażeń bardziej dookreślonego
-typu, na przykład nasze reguły dotyczące symbolu *p* wymagają wyrażeń typu *zdarzenie*. Żeby łatwiej
-było zauważyć w tekście reguły, które będziemy stosować w taki mechaniczny, to jest *całkowicie
-regularny* sposób, moglibyśmy przyjąć na przykład konwencję, zgodnie z którą napierw zapisujemy w
-nawiasach warunki stosowalności, potem rysujemy strzałkę *→*, a na końcu zapisujemy strukturę (a
-właściwie typ, o czym powiem więcej później) wyrażenia, które dana reguła pozwala nam razem uzyskać,
-to jest które oboje będziemy uznawać za *dopuszczalną i zarazem nieuchronną* - co nie znaczy, że
-*wystąpi*, bo *możemy nie zechcieć jej wyprowadzać* - konsekwencję wystąpienia czegoś, co pasuje do
-wzorca zapisanego w nawiasach przed strzałką:
+Niektóre reguły, takie jak te, które nazywamy przechodniością i symetrycznością relacji równości,
+można stosować do niemal dowolnych (poprawnych) wyrażeń, a inne wymagają wyrażeń bardziej
+dookreślonego typu, na przykład nasze reguły dotyczące symbolu *p* wymagają wyrażeń typu
+*zdarzenie*. Żeby łatwiej było zauważyć w tekście reguły, które będziemy stosować w taki
+mechaniczny, to jest *całkowicie regularny* sposób, moglibyśmy przyjąć na przykład konwencję,
+zgodnie z którą napierw zapisujemy w nawiasach warunki stosowalności, potem rysujemy strzałkę *→*, a
+na końcu zapisujemy strukturę (a właściwie typ, o czym powiem więcej później) wyrażenia, które dana
+reguła pozwala nam razem uzyskać, to jest które oboje będziemy uznawać za *dopuszczalną i zarazem
+nieuchronną* - co nie znaczy, że *wystąpi*, bo *możemy nie zechcieć jej wyprowadzać* - konsekwencję
+wystąpienia czegoś, co pasuje do wzorca zapisanego w nawiasach przed strzałką:
 
 *R1 : (x to zdarzenie, y to zdarzenie) → p(x, y) = p(y, x)*.
 
@@ -593,9 +597,9 @@ Nawet gdy terapeutka podejmuje temat powiedzmy *reakcji emocjonalnych*, które c
 postrzegać jako działania celowe (dlatego nazywamy je *reakcjami*), robi to przede wszystkim
 przyglądając się ich *adekwatności* i *adaptacyjności*, a także próbując dociec, z czego te reakcje
 *wynikają*. I wtedy chodzi o to, jaki te reakcje mają *sens*, szczególnie zaś o to, że reakcje
-emocjonalne *pełnią* (między innymi) *rolę ocen*. *Empatia* w terapii jest ważnym, ale mimo wszystko
-tylko *źródłem danych dotyczących zachowania*; empatia bez zdolności rozumowania na temat zachowania
-byłaby w procesie terapeutycznym po prostu bezużyteczna.
+emocjonalne *pełnią* (między innymi) *rolę* (ekspresji) *ocen*. *Empatia* w terapii jest ważnym, ale
+mimo wszystko tylko *źródłem danych dotyczących zachowania*; empatia bez zdolności rozumowania na
+temat zachowania byłaby w procesie terapeutycznym po prostu bezużyteczna.
 
 A czytanie tego tekstu? Albo robienie sobie rano kawy?
 
@@ -618,7 +622,7 @@ ostatecznie żebyśmy mogli sobie z tego rodzaju sprawami lepiej *radzić*.
 
 Czy nie jest tak, że *wszystko*, czym zajmują się matematycy i informatycy, należy automatycznie do
 przedmiotu zainteresowania psychologii naukowej po prostu dlatego, że to jest *coś, czym zajmują się
-ludzie*? W dodatku w drugą stronę to nie działa, bo chociaż matematycy i informatycy robią to co
+ludzie*? W dodatku w drugą stronę to nie działa, bo chociaż matematycy i informatycy robią to, co
 robią dlatego, że starają się realizować pewne cele, które możemy określić ogólnie jako *badanie
 logicznych i fizycznych konsekwencji reguł*, to jednak działanie celowe jako takie *nie* jest
 centralnym przedmiotem zainteresowania matematyki czy informatyki. Mówiąc inaczej, ani matematycy
@@ -671,7 +675,7 @@ neuronalnym.
 
 I nawet już samo to, że ten sam proces możemy opisać z różnych perspektyw, jest *matematyzowalne* -
 szczególnie dobrze nadaje się do tego teoria kategorii - po prostu dlatego, że możemy o tym mówić i
-myśleć jasno i konsekwentnie. A to, że kluczową rolę odgrywa w tym wszystkim ocena można wyrazić
+myśleć jasno i konsekwentnie. A to, że kluczową rolę odgrywa w tym wszystkim ocena, można wyrazić
 formalnie i wprost za pomocą [*relacji
 porządku*](https://pl.wikipedia.org/wiki/Cz%C4%99%C5%9Bciowy_porz%C4%85dek). Wreszcie to, że to jest
 zarazem *proces fizyczny* i *racjonalny*, albo "sensowny", ale ta racjonalność, logiczność, czy
@@ -718,12 +722,13 @@ imperatywnemu*](https://pl.wikipedia.org/wiki/Programowanie_imperatywne), które
 nazwy trybu rozkazującego w języku naturalnym, i [*programowaniu
 funkcyjnemu*](https://pl.wikipedia.org/wiki/Programowanie_funkcyjne), którego nazwa pochodzi od
 pojęcia funkcji matematycznej, z którego to pojęcia w pewnym sensie [wyrasta cała matematyka
-teoretyczna](https://youtu.be/zHU1xH6Ogs4?si=6bWm4E0TJgOhdF9p&t=43). Programowanie funkcyjne to w
-pewnym technicznym znaczeniu
+teoretyczna](https://youtu.be/zHU1xH6Ogs4?si=6bWm4E0TJgOhdF9p&t=43).
+
+Programowanie funkcyjne to w pewnym technicznym znaczeniu
 [*dokładnie*](https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence) czysta matematyka,
 albo matematyka teoretyczna, a programowanie imperatywne to skomputeryzowana matematyka stosowana.
-Te dwa paradygmaty składają się na *wyidealizowany model logicznej interakcji ze światem fizycznym*.
-Z tej perspektywy matematyka i programowanie (imperatywne) mogą być rozumiane jako dwie
+Te dwa paradygmaty razem składają się na *wyidealizowany model logicznej interakcji ze światem
+fizycznym*. Z tej perspektywy matematyka i programowanie (imperatywne) mogą być rozumiane jako dwie
 subdyscypliny psychologii, o ile tą ostatnią będziemy rozumieć jako naukę, której centralnym
 przedmiotem badań jest (jakiekolwiek) działanie celowe.
 
@@ -739,8 +744,8 @@ sumuję = funkcja (){
 }
 ```
 
-To jest akurat funkcja bezargumentowa, co poznajemy po pustych nawiasach po słowie "funkcja". A mimo
-to gdy działa reaguje na pewne wejścia. Ta funkcja jest też
+To jest akurat funkcja *bezargumentowa*, co poznajemy po pustych nawiasach po słowie "funkcja". A
+mimo to, kiedy ta funkcja działa, to *reaguje* na pewne wejścia. Ta funkcja jest też
 [*rekurencyjna*](https://pl.wikipedia.org/wiki/Rekurencja), bo w ostatnim kroku
 [*wywołuje*](https://www.etymonline.com/word/summon), czyli stosuje, [*samą
 siebie*](https://pl.wikipedia.org/wiki/Uroboros), przez co *trwa w swoim sposobie działania*. 
@@ -799,20 +804,21 @@ trzy dobre powody, żeby postrzegać biologię jako subdyscyplinę - odpowiednio
 informatyki (sic!), a więc też subdyscyplinę psychologii, rozumianej jako nauka o zachowaniu (a nie
 tylko o zachowywaniu Się), rozumianym jako (jakiekolwiek) działanie celowe.
 
-Całkiem dosłownie *wszystko co robimy*, w tym również to o czym i w jaki spośób myślimy,  jest
-przede wszystkim wynikiem *programowania społecznego*, które z kolei jest ostatecznie rezultatem
-działania zapisanego w każdej komórce *kodu* genetycznego. 
+Całkiem dosłownie *wszystko co robimy*, w tym również to o czym i w jaki spośób myślimy, jest przede
+wszystkim wynikiem *programowania społecznego*, które z kolei jest ostatecznie rezultatem działania
+zapisanego w każdej komórce *kodu* genetycznego. 
 
 Matematyka i informatyka to dwie subdyscypliny psychologii w tym znaczeniu, że dotyczą tylko dwóch
 spośród *trzech* fundamentalnych aspektów działania celowego, to jest aspektu logicznego (albo
 "konsekwentnego", albo "regularnego") i fizyczno-przyczynowego (albo interwencyjnego). Brakuje w
-nich tylko - i aż - celowości. To jednak oczywiście *nie* są dwie subdyscypliny w tym znaczeniu, że
-zajmują się nimi psychologowie, ponieważ współcześni psychologowie, w tym również Ci, którzy uważają
-się za naukowców, na ogół nie mają za bardzo pojęcia ani o matematyce, ani o programowaniu. Żeby się
-o tym przekonać, wystarczy zapytać wystarczająco wielu współczesnych psychologów o definicję
-regresji liniowej, którą psychologowie stosują w zdecydowanej większości publikacji. Albo zobaczyć
-jakie *elementarne* i *ważne błędy logiczne* można *często* znaleźć już w samych tytułach i
-abstraktach pisanych przez psychologów wysokopunktowanych publikacji recenzowanych.
+nich tylko - i aż - wyrażonej wprost celowości. To jednak oczywiście *nie* są dwie subdyscypliny w
+tym znaczeniu, że zajmują się nimi psychologowie, ponieważ współcześni psychologowie, w tym również
+Ci, którzy uważają się za naukowców, na ogół nie mają za bardzo pojęcia ani o matematyce, ani o
+programowaniu. Żeby się o tym przekonać, wystarczy zapytać wystarczająco wielu współczesnych
+psychologów o definicję regresji liniowej, którą psychologowie stosują w zdecydowanej większości
+publikacji. Albo zobaczyć jakie *elementarne* i *ważne błędy logiczne* można *często* znaleźć już w
+samych tytułach i abstraktach pisanych przez psychologów wysokopunktowanych publikacji
+recenzowanych.
 
 Niestety, zdecydowana większość współczesnych badaczy próbujących uprawiać psychologię naukową, mimo
 tego, że ta dyscyplina dotyczy niezwykle trudnych do postrzegania w sposób zdystansowany i
@@ -849,7 +855,8 @@ Tak się też [składa](https://plato.stanford.edu/entries/compositionality/), �
 
 <br>
 
-Rozumiesz więc, że trochę mnie przy tym [ponosi](https://www.etymonline.com/word/inspiration), prawda?
+Dlatego nie można się dziwić, że trochę mnie przy tym
+[ponosi](https://www.etymonline.com/word/inspiration), prawda?
 
 <br>
 
@@ -896,14 +903,15 @@ werbalny - język. To są więc warunki *konieczne* bycia tego rodzaju eksperyme
 co z warunkami *wystarczającymi*? Otóż ten dowód nie wymaga *żadnych* założeń na temat
 *implementacji*. W szczególności, wniosek o posiadaniu pamięci i innych zdolności czy funkcji
 psychologicznych wynika tu nieuchronnie, to znaczy logicznie, z założeń i danych, niezależnie od
-tego, czy badany podmiot ma mózg, a nawet od tego, czy żyje, albo czy jest świadomy.
+tego, czy badany podmiot albo wręcz "obiekt" ma mózg, a nawet od tego, czy żyje, albo czy jest
+świadomy.
 
 A wiesz dlaczego warto odkrywać takie abstrakcyjne definicje? Między innymi dlatego, że pojęcia
 zadania, celu, poprawności, percepcji i reakcji motorycznej można z kolei zdefiniować na tyle
 abstrakcyjnie, żeby dało się *odkrywać psychologiczny charakter zjawisk*, które wcześniej się takie
 nie wydawały. To znaczy odkrywać, że do opisu czy wyjaśniania tych zjawisk *można i warto stosować
-konsekwentnie psychologiczne pojęcia funkcjonalne*, takie jak pojęcia percepcji, pamięci, uwagi,
-osobowości, albo motywacji.
+konsekwentnie psychologiczne pojęcia*, takie jak pojęcia percepcji, pamięci, uwagi, osobowości, albo
+motywacji.
 
 Czy to nie jest ciekawe?
 
@@ -918,7 +926,7 @@ fenomenalnej](https://pl.wikipedia.org/wiki/Trudny_problem_%C5%9Bwiadomo%C5%9Bci
 chyba, że *to* nie jest ciekawe. Z perspektywy zewnętrznego obserwatora można uzyskać czasem
 jednoznaczny - mimo, że empiryczny - dowód, że jakiś podmiot ma na przykład pamięć, albo uwagę
 selektywną, albo ma zdolność planowania, albo potrafi posługiwać się językiem, itd. Dlatego, że
-*zachowywać się tak, jakby się miało* na przykład *pamięć znaczy to samo, co mieć pamięć*. Ale *nie
+*zachowywać się tak, jakby się miało* na przykład *pamięć, znaczy to samo, co mieć pamięć*. Ale *nie
 da się jednoznacznie odróżnić podmiotów naprawdę świadomych od takich, które tylko zachowują się
 tak, jakby były świadome*, a akurat w przypadku świadomości fenomenalnej to *nie* jest to samo.
 Ponieważ w odróżnieniu od takich niewątpliwie centralnych dla psychologii pojęć jak pamięć, uwaga,
@@ -988,7 +996,7 @@ Podobnie, jeden z *aksjomatów* Peano mówi, że *0* jest liczbą naturalną. Mo
 naturalną, bo tak (to jest ta aksjomatyczność). Ale nie trzeba. Niezależnie od tego, czy przyjmiemy,
 że liczba zero w takim lub innym znaczeniu istnieje, czy że przyjmując aksjomat, że *0* jest liczbą
 naturalną, umawiamy się tylko na pewien użyteczny sposób mówienia, teoria liczb naturalnych będzie
-działała tak samo dobrze jako narzędzie rozwiązywania typowych problemów do jakich jej używamy.
+działała tak samo dobrze jako narzędzie rozwiązywania typowych problemów, do jakich jej używamy.
 Fragment "bo tak" można więc rozumieć jako znaczący coś w rodzaju "będziemy odtąd w ten sposób
 pisać", to jest jako *arbitralną regułę komunikacyjną*; zawsze przecież piszemy *do kogoś*, nawet
 jeśli tym kimś jesteśmy my sami (w przyszłości). Inny *aksjomat* Peano mówi z kolei, że istnieje
