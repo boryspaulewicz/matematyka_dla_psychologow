@@ -220,7 +220,7 @@ wykonać następne zadanie, a później ewentualnie wróć do tego*.
 
 I pamiętaj proszę, że nie można skutecznie postanowić skończyć żadnego zadania, skutecznie można
 jedynie *postanowić zacząć*. Można to zrobić skutecznie, bo samo to postanowienie jest już pierwszym
-- i najważniejszym - krokiem na drodze do znalezienia rozwiązania; reszta zależy od nas tylko
+— i najważniejszym — krokiem na drodze do znalezienia rozwiązania; reszta zależy od nas tylko
 częściowo. Każdy *rzeczywisty* umysł jest zawsze umysłem *początkującego*.
 
 <hr>
