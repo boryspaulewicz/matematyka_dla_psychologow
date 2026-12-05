@@ -27,7 +27,7 @@ powtarzał*. Co nie znaczy, że zrozumienie przyjdzie szybko.
 
 Ponieważ najtrudniejszymi częściami obydwu rozdziałów są fragmenty dotyczące *curryingu*, to jest
 sposobu, w jaki funkcje *jednoargumentowe* mogą udawać funkcje *wieloargumentowe*, zanim dotrę do
-tego tematu omówię szczegółowo kilka prostych przykładów funkcji i zaproponuję Ci wykonanie niezbyt
+tego tematu, omówię szczegółowo kilka prostych przykładów funkcji i zaproponuję Ci wykonanie niezbyt
 skomplikowanych i moim zdaniem wskazanych na tym etapie zadań.
 
 Jednym z ważniejszych aspektów uczenia się czegoś nowego jest stopniowe przyzwyczajenie się do
@@ -141,7 +141,8 @@ W Leanie można definiować stałe (nieskończenie) wielu różnych typów, nie 
 poniższy kod definiuje stałą o typie *tekstowym* (`String`), nazywanym przez informatyków typem
 *napisów*, *stałych łańcuchowych* lub [*literałów
 łańcuchowych*](https://pl.wikipedia.org/wiki/Litera%C5%82_%C5%82a%C5%84cuchowy) (to tylko różne
-nazwy na to samo). Zwróć proszę uwagę, że wartości tekstowe muszą być otoczone cudzysłowami.
+nazwy na to samo i moim zdaniem nie warto się tego specjalnie uczyć na pamięć). Zwróć proszę uwagę,
+że wartości tekstowe muszą być otoczone cudzysłowami.
 
 **Polecenie**: Skopiuj do Leana lub przepisz z pamięci:
 
