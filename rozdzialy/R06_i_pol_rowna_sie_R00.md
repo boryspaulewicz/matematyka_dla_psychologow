@@ -35,7 +35,7 @@ def identycznosc (typ : Type) (parametr : typ) : typ := parametr
 #eval identycznosc Nat 1   -- `1`
 
 -->
-(fun (typ : Type) => fun (parametr : typ) => parametr) Nat 1 -- `... : Nat`
+(fun (typ : Type) => (fun (parametr : typ) => parametr)) Nat 1 -- `... : Nat`
 
 -->
 (fun (parametr : Nat) => parametr) 1                         -- `... : Nat`
