@@ -193,8 +193,8 @@ To może wyobraź sobie jeszcze, że Twoja interakcja z myszą biegnącą po pod
 przez kamerę, o której istnieniu wcześniej nie wiedziałaś. Odkryłaś później to nagranie, a razem z
 nim wiele innych takich nagrań, pochodzących z takiego samego pokoju jak ten, w którym niedawno
 byłaś. I odkryłaś też wtedy coś jeszcze - na wszystkich tych nagraniach, za wyjątkiem tego, na
-którym widać Ciebie, widać taką samą, właściwie identyczną mysz, poruszającą się w taki sam sposób.
-Ale może wróćmy już do przerwanego wątku, bo na ten jest trochę za wcześnie.
+którym widać Ciebie, widać też taką samą mysz, poruszającą się w taki sam sposób. Ale może wróćmy
+już do przerwanego wątku, bo na ten jest trochę za wcześnie.
 
 Izomorfizm, który *zachowuje strukturę* obydwu przestrzeni (takie obiekty jak zbiór liczb
 rzeczywistych matematycy również nazywają \{abstrakcyjnymi\} przestrzeniami, chyba po prostu
