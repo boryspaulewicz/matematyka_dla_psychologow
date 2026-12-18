@@ -219,8 +219,8 @@ podwójnego widzenia jest właśnie to, że matematyka, w każdym razie ta *teor
 wtedy czy może "istnieje" głównie na poziomie typów. Co ciekawe, to bywa nawet trudniejsze dla
 doświadczonych *informatyków*, ponieważ w typowych (hm) językach programowania systemy typów
 odgrywają bardziej przyziemną rolę. Za to gdy zdążysz się już trochę oswoić z tym "nietypowym
-myśleniem o typach", Twoja zdolność rozumienia treści matematycznych i matematyzacji problemów czy
-pojęć zacznie się moim zdaniem rozwijać znacznie szybciej, niż gdybyś próbowała rozwijać ją w
+myśleniem o typach", Twoja zdolność do rozumienia treści matematycznych i matematyzacji problemów
+czy pojęć zacznie się moim zdaniem rozwijać znacznie szybciej, niż gdybyś próbowała rozwijać ją w
 bardziej tradycyjny sposób.
 
 Zaczynając rozumieć to, o czym będziemy mówili w następnym rozdziale, uruchomisz proces zasadniczo
