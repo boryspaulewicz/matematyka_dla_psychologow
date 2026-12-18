@@ -173,8 +173,8 @@ całkowitą pewność*, że ta mysz to właśnie *robi*, czyli że *do czegoś d
 wcześniej (o ile Ci wiadomo) i nie wiesz, skąd się wzięła, nie masz też *żadnego* wglądu w niezwykle
 złożone procesy biologiczne sterujące jej ruchami, a jednak wiesz, prawie na pewno, że ta mysz
 *stara się gdzieś szybko dotrzeć, omijając Cię, ponieważ stoisz jej na drodze*. Mówiąc ogólnie,
-złożony *fizyczny* ruch myszy ma dla Ciebie pewien wyraźny i niemal natychmiast zrozumiały
-*sens*. Skąd to wszystko wiesz? I jak bardzo, a szczególnie *w jaki sposób* mogłabyś się Twoim
+złożony *fizyczny* ruch myszy ma dla Ciebie pewien wyraźny i niemal natychmiast zrozumiały *sens*.
+Skąd to wszystko wiesz? I wreszcie jak bardzo, a przede wszystkim *w jaki sposób* mogłabyś się Twoim
 zdaniem w takiej sytuacji mylić?
 
 Przed chwilą namawiałem Cię, żebyś spróbowała oddzielić dwa sposoby postrzegania obiektów
