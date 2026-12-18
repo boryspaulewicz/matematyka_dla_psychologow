@@ -674,6 +674,11 @@ I jeszcze raz Weronice Chmielik, za znalezienie w rozdziale 6 fragmentu, w któr
 posłużyłem się terminem technicznym "spójnik logiczny", nazywając spójnikami logicznymi również
 kwantyfikatory. 
 
+I jeszcze raz Weronice Chmielik, za zauważenie w rozdziale 7 wady opisu pewnego sposobu tworzenia
+układu współrzędnych kartezjańskich, która polegała na pominięciu konieczności wyboru kierunku na
+drugiej osi, a także za uświadomienie mi, że pisząc w tym rozdziale o Elementach Euklidesa
+powinienem był zaznaczyć, że chodzi o część dotyczącą geometrii.
+
 [Informacja chce być wolna.](https://en.wikipedia.org/wiki/Information_wants_to_be_free)
 
 <hr>
