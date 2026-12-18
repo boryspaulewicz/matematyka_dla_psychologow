@@ -228,12 +228,12 @@ taki sam jak ten, dzięki któremu byłaś w stanie rozwiązywać problemy geome
 wydawały Ci się proste, ale które bez wcześniejszego przyzwyczajenia się do patrzenia na nie jako na
 problemy liczbowe byłyby tak trudne, że być może nawet nierozwiązywalne. To znaczy, całe ogromne (i
 jednocześnie bardzo "podstawowe") obszary matematyki stopniowo staną się dla Ciebie znacznie
-łatwiejsze w obsłudze. W dodatku uczenie się matematyki *metodą prób i błędów*, to jest w ramach
-mniej lub bardziej swobodnej *eksploracji*, będzie miało większy sens, ponieważ wszystko, czego byś
-nie spróbowała, będzie automatycznie sprawdzone pod względem poprawności przez praktycznie
-niezawodny program. A że nie będzie obok żadnego nauczyciela, to też nikt Cię nie będzie
-*oceniał*. Pojawi się dzięki temu możliwość używania matematyki, w granicach wyznaczonych tylko
-przez aktualny poziom Twojego zrozumienia i wiedzy, w sposób w pewnym sensie maksymalnie *twórczy*.
+łatwiejsze w obsłudze. W dodatku uczenie się matematyki *metodą prób i błędów*, to znaczy w ramach
+mniej lub bardziej swobodnej *eksploracji*, będzie dla Ciebie miało większy sens, ponieważ wszystko,
+czego byś nie spróbowała, będzie automatycznie sprawdzone pod względem poprawności przez praktycznie
+niezawodny program. A że nie będzie obok żadnego nauczyciela, to też nikt Cię nie będzie *oceniał*.
+Pojawi się dzięki temu możliwość używania matematyki, w granicach wyznaczonych tylko przez aktualny
+poziom Twojego zrozumienia i wiedzy, w sposób w pewnym sensie maksymalnie *twórczy*.
 
 Curry i Howard odkryli zachowujący strukturę izomorfizm, a dokładniej odpowiedniość bliską
 izomorfizmowi, między systemami logiki formalnej, takimi jak logika konstruktywna, nazywana również
