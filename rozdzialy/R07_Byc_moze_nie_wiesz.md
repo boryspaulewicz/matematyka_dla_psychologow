@@ -54,12 +54,12 @@ liczbowego.
 
 [Geometria euklidesowa](https://pl.wikipedia.org/wiki/Geometria_euklidesowa), o której też już być
 może słyszałaś, jest pierwszym w historii przykładem aksjomatycznej teorii tego typu struktur. Być
-może jednak nie wiedziałaś dotąd, że liczby nie odgrywają w tej teorii ważnej roli. W
-[*Elementach*](http://aleph0.clarku.edu/~djoyce/java/elements/toc.html) Euklidesa znajdziemy tylko
-*rysunkowe reprezentacje* wyidealizowanych obiektów geometrycznych i wyrażone w języku naturalnym
-definicje i aksjomaty, które te obiekty mają spełniać, a także rozumowania polegające na
-wyprowadzaniu z tych definicji i aksjomatów różnych twierdzeń. No może takie na przykład pojęcie
-*trój*kąta wymaga posługiwania się liczbą $3$, ale chyba wiesz, o co mi chodzi.
+może jednak nie wiedziałaś dotąd, że liczby nie odgrywają w geometrycznej części teorii Euklidesa
+ważnej roli. W tej części [*Elementów*](http://aleph0.clarku.edu/~djoyce/java/elements/toc.html)
+znajdziemy tylko *rysunkowe reprezentacje* wyidealizowanych obiektów geometrycznych i wyrażone w
+języku naturalnym definicje i aksjomaty, które te obiekty mają spełniać, a także rozumowania
+polegające na wyprowadzaniu z tych definicji i aksjomatów różnych twierdzeń. No może takie na
+przykład pojęcie *trój*kąta wymaga posługiwania się liczbą $3$, ale chyba wiesz, o co mi chodzi.
 
 Na przykład, jest tam aksjomat, który mówi, że wszystkie kąty proste są równe. Być może od razu
 myślisz o kątach prostych jako takich, które mają *90* stopni, a o równości kątów jako o równości
@@ -72,17 +72,17 @@ Pewne problemy geometryczne dają się w taki czysto geometryczny sposób analiz
 wygodnie, ale zdecydowanie nie wszystkie. Jeżeli teraz zdecydujemy, że na naszej wyidealizowanej
 płaszczyznie znajdują się (bo my je tam wstawiliśmy) dwie linie przecinające się pod kątem prostym
 *i* naniesiemy na jedną z nich, ale nie w miejscu przecięcia, jakiś punkt czy kreskę, którą
-oznaczymy (bo tak) liczbą *1*, to dzięki tym *decyzjom* (a nie *założeniom*) uzyskamy *układ
-współrzędnych kartezjańskich*.
+oznaczymy (bo tak) liczbą *1*, i wreszcie *wybierzemy* kierunek dodatni na drugiej osi, to dzięki
+tym *decyzjom* (a nie *założeniom*) uzyskamy *układ współrzędnych kartezjańskich*.
 
-Wystarczy nam ten jeden, definiujący jednostkę odległości punkt, i od razu będziemy mieli
-jednoznacznie wyznaczoną - bo wynikającą z niego w naturalny sposób - podziałkę na obydwu osiach.
-Dzięki połączeniu tych elementów, to jest dwóch przecinających się osi i wynikającej z wybranej
-jednostki odległości podziałki na obu, nasz (całkowicie zmyślony) układ współrzędnych działa (a
-właściwie *może być przez nas używany*) jak doskonały tłumacz. Ten tłumacz każdemu punktowi na
-każdej z osi (ale uwaga, nie mówimy jeszcze o punktach w dowolnym miejscu na *płaszczyźnie*)
-przyporządkowuje unikalną liczbę rzeczywistą, i odwrotnie, każdej liczbie rzeczywistej
-przyporządkowuje na każdej z osi unikalny punkt.
+Wystarczy nam ten jeden, definiujący jednostkę odległości punkt, razem z wyborem kierunku na drugiej
+osi, i od razu będziemy mieli jednoznacznie wyznaczoną - bo wynikającą z niego w naturalny sposób -
+podziałkę na obydwu osiach. Dzięki połączeniu tych elementów, to jest dwóch przecinających się osi i
+wynikającej z wybranej jednostki odległości podziałki na obu, nasz (całkowicie zmyślony) układ
+współrzędnych działa (a właściwie *może być przez nas używany*) jak doskonały tłumacz. Ten tłumacz
+każdemu punktowi na każdej z osi (ale uwaga, nie mówimy jeszcze o punktach w dowolnym miejscu na
+*płaszczyźnie*) przyporządkowuje unikalną liczbę rzeczywistą, i odwrotnie, każdej liczbie
+rzeczywistej przyporządkowuje na każdej z osi unikalny punkt.
 
 W ten sposób uzyskujemy metodę wiernego tłumaczenia w obie strony między pewnymi obiektami czysto
 geometrycznymi, to jest punktami *na* każdej z osi traktowanej z osobna i *pojedynczymi* liczbami
