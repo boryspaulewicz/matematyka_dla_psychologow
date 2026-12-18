@@ -209,19 +209,19 @@ samowystarczalnym *językiem*. Dlatego między innymi tak chętnie korzystamy z 
 tak bardzo je sobie cenimy. A każdy zachowujący strukturę izomorfizm jest doskonałą analogią.
 
 Izomorfizm Curry'ego-Howarda pozwala osiągnąć coś podobnego do tego, co umożliwia układ
-kartezjański, tylko na poziomie *metamatematycznym*, bo pozwala na wymienne posługiwanie się
-myśleniem/językiem *matematycznym* i *programistycznym*. Żeby zacząć przygodę z tym izomorfizmem,
-trzeba tylko cierpliwie ćwiczyć przełączanie się między dwoma, dobrze określonymi, ale początkowo z
-konieczności trochę obcymi sposobami patrzenia na *typy*.
+kartezjański, tyle, że na poziomie *metamatematycznym*, ponieważ pozwala na wymienne posługiwanie
+się myśleniem/językiem *matematycznym* i *programistycznym*. I żeby zacząć przygodę z tym
+izomorfizmem, musimy tylko cierpliwie ćwiczyć przełączanie się między dwoma, dobrze określonymi, ale
+początkowo z konieczności trochę obcymi sposobami patrzenia na *typy*.
 
-Być może jedną z głównych trudności pojawiających się podczas przyzwyczajania się do tego
-(podwójnego) punktu widzenia jest właśnie to, że matematyka, w każdym razie ta *teoretyczna*,
-"rozgrywa się" wtedy czy może "istnieje" głównie na poziomie typów. Co ciekawe, to bywa nawet
-trudniejsze dla doświadczonych *informatyków*, ponieważ w typowych (hm) językach programowania
-systemy typów odgrywają bardziej przyziemną rolę. Za to gdy zdążysz się już trochę oswoić z tym
-"nietypowym myśleniem o typach", Twoja zdolność rozumienia treści matematycznych i matematyzacji
-problemów czy pojęć zacznie się moim zdaniem rozwijać znacznie szybciej, niż gdybyś próbowała
-rozwijać ją w bardziej tradycyjny sposób.
+Być może jedną z głównych trudności pojawiających się podczas przyzwyczajania się do tego rodzaju
+podwójnego widzenia jest właśnie to, że matematyka, w każdym razie ta *teoretyczna*, "rozgrywa się"
+wtedy czy może "istnieje" głównie na poziomie typów. Co ciekawe, to bywa nawet trudniejsze dla
+doświadczonych *informatyków*, ponieważ w typowych (hm) językach programowania systemy typów
+odgrywają bardziej przyziemną rolę. Za to gdy zdążysz się już trochę oswoić z tym "nietypowym
+myśleniem o typach", Twoja zdolność rozumienia treści matematycznych i matematyzacji problemów czy
+pojęć zacznie się moim zdaniem rozwijać znacznie szybciej, niż gdybyś próbowała rozwijać ją w
+bardziej tradycyjny sposób.
 
 Zaczynając rozumieć to, o czym będziemy mówili w następnym rozdziale, uruchomisz proces zasadniczo
 taki sam jak ten, dzięki któremu byłaś w stanie rozwiązywać problemy geometryczne, które czasem
