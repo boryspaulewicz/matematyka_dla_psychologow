@@ -214,7 +214,7 @@ się myśleniem/językiem *matematycznym* i *programistycznym*. I żeby zacząć
 izomorfizmem, musimy tylko cierpliwie ćwiczyć przełączanie się między dwoma, dobrze określonymi, ale
 początkowo z konieczności trochę obcymi sposobami patrzenia na *typy*.
 
-Być może jedną z głównych trudności pojawiających się podczas przyzwyczajania się do tego rodzaju
+Być może jedną z głównych trudności pojawiających się podczas przyzwyczajania się do takiego
 podwójnego widzenia jest właśnie to, że matematyka, w każdym razie ta *teoretyczna*, "rozgrywa się"
 wtedy czy może "istnieje" głównie na poziomie typów. Co ciekawe, to bywa nawet trudniejsze dla
 doświadczonych *informatyków*, ponieważ w typowych (hm) językach programowania systemy typów
