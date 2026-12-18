@@ -663,21 +663,16 @@ głębszych zmian struktury tekstu.
 
 Jagodzie Andrzejewskiej, za pomoc w napisaniu bardziej klarownej wersji pewnego fragmentu rozdziału 19.
 
-Weronice Chmielik, za błyskawiczne znalezienie (w niedzielę!) dwóch błędów, jednego dotyczącego nazwy relacji
-(było napisane, że chodzi o zwrotność, a chodziło o symetryczność) i jednego polegającego na tym, że w pewnym
-miejscu było napisane `x`, a powinno być `y`.
-
-Znowu Weronice Chmielik, za znalezienie błędu w rozdziale 5 (zamiast `2` miało być `dziesiec`) i wykrycie
-mylącego fragmentu dotyczącego "samodzielności" pewnego fragmentu kodu.
-
-I jeszcze raz Weronice Chmielik, za znalezienie w rozdziale 6 fragmentu, w którym zbyt swobodnie
-posłużyłem się terminem technicznym "spójnik logiczny", nazywając spójnikami logicznymi również
-kwantyfikatory. 
-
-I jeszcze raz Weronice Chmielik, za zauważenie w rozdziale 7 wady opisu pewnego sposobu tworzenia
+Weronice Chmielik, za błyskawiczne znalezienie (w niedzielę!) dwóch błędów, jednego dotyczącego
+nazwy relacji (było napisane, że chodzi o zwrotność, a chodziło o symetryczność) i jednego
+polegającego na tym, że w pewnym miejscu było napisane `x`, a powinno być `y`. Za znalezienie błędu
+w rozdziale 5 (zamiast `2` miało być `dziesiec`) i wykrycie mylącego fragmentu dotyczącego
+"samodzielności" pewnego fragmentu kodu. Za znalezienie w rozdziale 6 fragmentu, w którym zbyt
+swobodnie posłużyłem się terminem technicznym "spójnik logiczny", nazywając spójnikami logicznymi
+również kwantyfikatory. I jeszcze za zauważenie w rozdziale 7 wady opisu pewnego sposobu tworzenia
 układu współrzędnych kartezjańskich, która polegała na pominięciu konieczności wyboru kierunku na
 drugiej osi, a także za uświadomienie mi, że pisząc w tym rozdziale o Elementach Euklidesa
-powinienem był zaznaczyć, że chodzi o część dotyczącą geometrii.
+powinienem był zaznaczyć, że chodzi o tą część Elementów, która dotyczy geometrii.
 
 [Informacja chce być wolna.](https://en.wikipedia.org/wiki/Information_wants_to_be_free)
 
